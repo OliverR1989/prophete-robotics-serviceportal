@@ -1,0 +1,16 @@
+:root {
+    --color-primary-button: #2563EB;
+    --color-primary-button-hover: #1d4ed8;
+    --color-primary-background: #F6F7F9;
+    --color-primary-card: #FFFFFF;
+    --color-primary-error: #DC2626;
+    --color-primary-sidebar: #1E293B;
+    --color-primary-border: #CBD5E1;
+    --color-primary-text: #0F172A;
+    --color-primary-text-light: #475569;
+
+    --radius-button: 10px;
+    --radius-card: 10px;
+    
+    --font-family: 'Inter', sans-serif;
+}

@@ -1,6 +1,9 @@
 * {
     box-sizing: border-box;
     margin: 0;
+}
+
+html {
     scroll-behavior: smooth;
 }
 
@@ -9,10 +12,11 @@ body {
     width: 100%;
     display: flex;
     flex-direction: column;
+    background-color: var(--color-primary-background);
 }
 
 header {
-    height: 100px;
+    min-height: 100px;
     width: 100%;
     display: flex;
     justify-content: center;
@@ -36,16 +40,16 @@ header {
 }
 
 .sign-up-button {
-    background-color: #007BFF;
+    background-color: var(--color-primary-button);
     color: white;
     border: none;
     padding: 10px 20px;
-    border-radius: 10px;
+    border-radius: var(--radius-button);
     cursor: pointer;
 }
 
 .sign-up-button:hover {
-    background-color: #0056b3;
+    background-color: var(--color-primary-button-hover);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
@@ -68,11 +72,10 @@ main {
 }
 
 .login-card {
-    height: 400px;
     width: 100%;
     max-width: 400px;
-    background-color: #f5f5f5;
-    border-radius: 30px;
+    background-color: var(--color-primary-card);
+    border-radius: var(--radius-card);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     display: flex;
     flex-direction: column;
@@ -88,33 +91,33 @@ main {
     gap: 10px;
 }
 
-.checkbox-form {
+.checkbox-options {
     width: 100%;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-    gap: 20px;
 }
 
-input[type="text"], input[type="password"] {
+input[type="email"],
+input[type="password"] {
     width: 100%;
     padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    border: 1px solid var(--color-primary-border);
+    border-radius: var(--radius-button);
 }
 
 .submit-button {
-    background-color: #007BFF;
+    background-color: var(--color-primary-button);
     color: white;
     border: none;
     padding: 10px 20px;
-    border-radius: 5px;
+    border-radius: var(--radius-button);
     cursor: pointer;
 
 }
 
 .submit-button:hover {
-    background-color: #0056b3;
+    background-color: var(--color-primary-button-hover);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
@@ -139,27 +142,36 @@ footer {
 
 h1 {
     font-size: 2rem;
-    color: #333;
-    font-family: 'Inter';
+    color: var(--color-primary-text);
+    font-family: var(--font-family);
     font-weight: 700;
 }
 
 h2 {
     font-size: 1.5rem;
-    color: #333;
-    font-family: 'Inter';
+    color: var(--color-primary-text);
+    font-family: var(--font-family);
     font-weight: 700;
 }
 
-p, label, input, a {
+input {
     font-size: 1rem;
-    color: #666;
-    font-family: 'Inter';
+    color: var(--color-primary-text-light);
+    font-family: var(--font-family);
+    font-weight: 400;
+}
+
+p,
+label,
+a {
+    font-size: 1rem;
+    color: var(--color-primary-text);
+    font-family: var(--font-family);
     font-weight: 400;
 }
 
 button {
     font-size: 1rem;
-    font-family: 'Inter';
+    font-family: var(--font-family);
     font-weight: 500;
 }
