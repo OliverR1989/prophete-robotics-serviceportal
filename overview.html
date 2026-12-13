@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overview - Prophete Robotics Service Portal</title>
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/typography.css">
+    <link rel="stylesheet" href="./styles/overview.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h2>Prophete Robotics</h2>
+            <p>Service Portal</p>
+        </div>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="overview.html">Overview</a></li>
+                <li><a href="new-ticket.html">New Tickets</a></li>
+                <li><a href="my-robots.html">My Robots</a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="contact">
+                <p>Contact Support:</p>
+                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                <a href="mailto:support@prophete-robotics.com">support@prophete-robotics.com</a>
+            </div>
+            <div class="legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Imprint</a>
+            </div>
+        </div>
+    </div>
+    <main>
+        <div class="main-wrapper">
+            <div class="main-header">
+                <h1>Customer Portal</h1>
+                <div class="user-info">
+                    <div class="user-initials">AB</div>
+                    <p>Alex Brown</p>
+                    <a href="logout.html">Logout</a>
+                </div>
+            </div>
+            <div class="main-content">
+                <section class="overview-section">
+                    <div class="overview-header">
+                        <h2>Welcome, Alex!</h2>
+                        <a href="new-ticket.html" class="btn">Create New Ticket</a>
+                    </div>
+                    <div class="overview-cards">
+                        <div class="overview-card">
+                            <h3>My Robots</h3>
+                            <p>3 Robots Registered</p>
+                        </div>
+                        <div class="overview-card">
+                            <h3>Open Tickets</h3>
+                            <p>2 Tickets Open</p>
+                        </div>
+                        <div class="overview-card">
+                            <h3>Closed Tickets</h3>
+                            <p>5 Tickets Closed</p>
+                        </div>
+                        <div class="overview-card">
+                            <h3>In Progress Tickets</h3>
+                            <p>1 Ticket In Progress</p>
+                        </div>
+                    </div>
+                </section>
+                <section class="tickets-section">
+                    <div class="tickets-header">
+                        <h2>My Tickets</h2>
+                        <div class="filter">
+                            <label for="status-filter">Filter by Status:</label>
+                            <select id="status-filter">
+                                <option value="all">All</option>
+                                <option value="open">Open</option>
+                                <option value="closed">Closed</option>
+                                <option value="in-progress">In Progress</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="tickets-list">
+                        <div class="ticket-card open">
+                            <h3>Ticket #12345</h3>
+                            <p>Robot: RB-001</p>
+                            <p>Status: Open</p>
+                            <p>Issue: Robot not responding</p>
+                            <p>Created: 2024-06-01 </p>
+                            <a href="ticket-details.html">View Details</a>
+                        </div>
+                        <div class="ticket-card closed">
+                            <h3>Ticket #12344</h3>
+                            <p>Robot: RB-002</p>
+                            <p>Status: Closed</p>
+                            <p>Issue: Battery replacement</p>
+                            <p>Created: 2024-06-01 </p>
+                            <a href="ticket-details.html">View Details</a>
+                        </div>
+                        <div class="ticket-card in-progress">
+                            <h3>Ticket #12346</h3>
+                            <p>Robot: RB-003</p>
+                            <p>Status: In Progress</p>
+                            <p>Issue: Software update required</p>
+                            <p>Created: 2024-06-01 </p>
+                            <a href="ticket-details.html">View Details</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

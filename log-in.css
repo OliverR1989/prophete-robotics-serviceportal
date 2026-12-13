@@ -1,0 +1,177 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-primary-background);
+}
+
+header {
+    min-height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-wrapper {
+    height: 100px;
+    width: 100%;
+    max-width: 1440px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px;
+}
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sign-up-button {
+    background-color: var(--color-primary-button);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--radius-button);
+    cursor: pointer;
+}
+
+.sign-up-button:hover {
+    background-color: var(--color-primary-button-hover);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-wrapper {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 120px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--color-primary-card);
+    border-radius: var(--radius-card);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.checkbox-options {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--color-primary-border);
+    border-radius: var(--radius-button);
+}
+
+.submit-button {
+    background-color: var(--color-primary-button);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--radius-button);
+    cursor: pointer;
+
+}
+
+.submit-button:hover {
+    background-color: var(--color-primary-button-hover);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-wrapper {
+    height: 100px;
+    width: 100%;
+    max-width: 1440px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 0 120px;
+}
+
+h1 {
+    font-size: 2rem;
+    color: var(--color-primary-text);
+    font-family: var(--font-family);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: var(--color-primary-text);
+    font-family: var(--font-family);
+    font-weight: 700;
+}
+
+input {
+    font-size: 1rem;
+    color: var(--color-primary-text-light);
+    font-family: var(--font-family);
+    font-weight: 400;
+}
+
+p,
+label,
+a {
+    font-size: 1rem;
+    color: var(--color-primary-text);
+    font-family: var(--font-family);
+    font-weight: 400;
+}
+
+button {
+    font-size: 1rem;
+    font-family: var(--font-family);
+    font-weight: 500;
+}
