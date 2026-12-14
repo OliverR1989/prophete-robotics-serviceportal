@@ -8,9 +8,13 @@
     --color-border: #CBD5E1;
     --color-text: #0F172A;
     --color-text-light: #475569;
+    --color-sidebar-text-p: #FFFFFF;
+    --color-sidebar-text-a: #999393;
+    --color-sidebar-current-page: #334155;
+
 
     --radius-button: 10px;
     --radius-card: 10px;
-    
+
     --font-family: 'Inter', sans-serif;
 }

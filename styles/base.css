@@ -11,6 +11,27 @@ body {
     min-height: 100vh;
     width: 100%;
     display: flex;
-    background-color: var(--color-primary-background);
+    background-color: var(--color-background);
     font-family: var(--font-family);
+}
+
+h1 {
+    font-size: 2rem;
+    color: var(--color-text);
+    font-family: var(--font-family);
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: var(--color-text);
+    font-family: var(--font-family);
+    font-weight: 700;
+}
+
+p,label, a {
+    font-size: 1rem;
+    color: var(--color-text);
+    font-family: var(--font-family);
+    font-weight: 400;
 }

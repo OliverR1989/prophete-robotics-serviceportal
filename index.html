@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/typography.css">
     <link rel="stylesheet" href="./styles/base.css">
+    <link rel="stylesheet" href="./styles/layout.css">
     <link rel="stylesheet" href="./styles/log-in.css">
 </head>
 
@@ -16,13 +17,20 @@
     <header>
         <div class="header-wrapper">
             <div class="header-title">
-                <h2>Prophete Robotics</h2>
+                <p>Prophete Robotics</p>
                 <p>Welcome to the Service Portal</p>
             </div>
             <div class="header-buttons">
                 <p>no account yet?</p>
                 <a class="sign-up-button" href="#">Sign Up</a>
             </div>
+        </div>
+        <div class="language-switcher">
+            <label for="language-select">Language:</label>
+            <select id="language-select">
+                <option value="en" selected>English</option>
+                <option value="de">Deutsch</option>
+            </select>
         </div>
     </header>
     <main>
@@ -53,6 +61,7 @@
         <div class="footer-wrapper">
             <a href="#">Privacy</a>
             <a href="#">Imprint</a>
+            <p>Demo - For Testing Purposes Only</p>
         </div>
     </footer>
 </body>

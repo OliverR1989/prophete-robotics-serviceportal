@@ -1,93 +1,64 @@
-.page {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    min-width: 0;
-}
-
 main {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 2rem 2rem;
-    background-color: var(--color-background);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 2rem;
+  background-color: var(--color-background);
+  gap: 2rem;
 }
 
 .overview-section {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .overview-header {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 1rem;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
 }
 
 .overview-cards {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
 }
 
 .overview-card {
-    width: 30%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1rem 1rem;
-    border-radius: var(--radius-card);
-    background-color: var(--color-card);
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+  border-radius: var(--radius-card);
+  background-color: var(--color-card);
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .tickets-section {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-between;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
 
 }
 
 .tickets-header {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin: 1rem;
-}
-
-.tickets-list {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-}
-
-.ticket-card {
-    width: 100%;
-    max-height: 30%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1rem 1rem;
-    border-radius: 1rem;
-    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-    background-color: var(--color-card);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
 }
 
 .table-wrapper {
@@ -99,7 +70,7 @@ main {
   border-collapse: separate;
   border-spacing: 0;
   overflow: hidden;
-  background-color: var(--color-primary-card);
+  background-color: var(--color-card);
   border-radius: var(--radius-card);
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
@@ -108,15 +79,15 @@ main {
 .ticket-table td {
   padding: 14px 16px;
   text-align: left;
-  border-bottom: 1px solid var(--color-primary-border);
+  border-bottom: 1px solid var(--color-border);
   white-space: nowrap;
 }
 
 .ticket-table thead th {
   font-size: 0.8125rem;
   font-weight: 600;
-  color: var(--color-primary-text-light);
-  background-color: var(--color-primary-background);
+  color: var(--color-text-light);
+  background-color: var(--color-background);
 }
 
 .ticket-table tbody tr:last-child th,
@@ -125,13 +96,13 @@ main {
 }
 
 .ticket-table tbody tr:hover {
-  background-color: var(--color-primary-background);
+  background-color: var(--color-background);
 }
 
 .robot-model {
   display: block;
   font-size: 0.75rem;
-  color: var(--color-primary-text-light);
+  color: var(--color-text-light);
 }
 
 .status-chip {
@@ -142,16 +113,39 @@ main {
   font-weight: 600;
 }
 
-.status-chip--open        { background-color: #FEF3C7; color: #92400E; }
-.status-chip--in-progress { background-color: #DBEAFE; color: #1E40AF; }
-.status-chip--waiting     { background-color: #EDE9FE; color: #5B21B6; }
-.status-chip--closed      { background-color: #DCFCE7; color: #166534; }
+.status-chip--open {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.status-chip--in-progress {
+  background-color: #DBEAFE;
+  color: #1E40AF;
+}
+
+.status-chip--waiting {
+  background-color: #EDE9FE;
+  color: #5B21B6;
+}
+
+.status-chip--closed {
+  background-color: #DCFCE7;
+  color: #166534;
+}
 
 .priority {
   font-size: 0.8125rem;
   font-weight: 600;
 }
 
-.priority--critical { color: var(--color-primary-error); }
-.priority--high     { color: #B45309; }
-.priority--normal   { color: var(--color-primary-text-light); }
+.priority--critical {
+  color: var(--color-error);
+}
+
+.priority--high {
+  color: #B45309;
+}
+
+.priority--normal {
+  color: var(--color-text-light);
+}
