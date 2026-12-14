@@ -12,7 +12,7 @@ body {
     width: 100%;
     display: flex;
     flex-direction: column;
-    background-color: var(--color-primary-background);
+    background-color: var(--color-background);
 }
 
 header {
@@ -40,7 +40,7 @@ header {
 }
 
 .sign-up-button {
-    background-color: var(--color-primary-button);
+    background-color: var(--color-button);
     color: white;
     border: none;
     padding: 10px 20px;
@@ -49,7 +49,7 @@ header {
 }
 
 .sign-up-button:hover {
-    background-color: var(--color-primary-button-hover);
+    background-color: var(--color-button-hover);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
@@ -74,7 +74,7 @@ main {
 .login-card {
     width: 100%;
     max-width: 400px;
-    background-color: var(--color-primary-card);
+    background-color: var(--color-card);
     border-radius: var(--radius-card);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     display: flex;
@@ -102,12 +102,12 @@ input[type="email"],
 input[type="password"] {
     width: 100%;
     padding: 10px;
-    border: 1px solid var(--color-primary-border);
+    border: 1px solid var(--color-border);
     border-radius: var(--radius-button);
 }
 
 .submit-button {
-    background-color: var(--color-primary-button);
+    background-color: var(--color-button);
     color: white;
     border: none;
     padding: 10px 20px;
@@ -117,7 +117,7 @@ input[type="password"] {
 }
 
 .submit-button:hover {
-    background-color: var(--color-primary-button-hover);
+    background-color: var(--color-button-hover);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
@@ -142,21 +142,21 @@ footer {
 
 h1 {
     font-size: 2rem;
-    color: var(--color-primary-text);
+    color: var(--color-text);
     font-family: var(--font-family);
     font-weight: 700;
 }
 
 h2 {
     font-size: 1.5rem;
-    color: var(--color-primary-text);
+    color: var(--color-text);
     font-family: var(--font-family);
     font-weight: 700;
 }
 
 input {
     font-size: 1rem;
-    color: var(--color-primary-text-light);
+    color: var(--color-text-light);
     font-family: var(--font-family);
     font-weight: 400;
 }
@@ -165,7 +165,7 @@ p,
 label,
 a {
     font-size: 1rem;
-    color: var(--color-primary-text);
+    color: var(--color-text);
     font-family: var(--font-family);
     font-weight: 400;
 }

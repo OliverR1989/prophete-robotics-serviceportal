@@ -8,6 +8,8 @@
     <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/typography.css">
+    <link rel="stylesheet" href="./styles/base.css">
+    <link rel="stylesheet" href="./styles/layout.css">
     <link rel="stylesheet" href="./styles/overview.css">
 </head>
 
@@ -36,84 +38,98 @@
             </div>
         </div>
     </div>
-    <main>
-        <div class="main-wrapper">
-            <div class="main-header">
-                <h1>Customer Portal</h1>
+    <div class="page">
+        <header>
+            <div class="header-wrapper">
+                <p>Customer Portal</p>
                 <div class="user-info">
                     <div class="user-initials">AB</div>
                     <p>Alex Brown</p>
                     <a href="logout.html">Logout</a>
                 </div>
             </div>
-            <div class="main-content">
-                <section class="overview-section">
-                    <div class="overview-header">
-                        <h2>Welcome, Alex!</h2>
-                        <a href="new-ticket.html" class="btn">Create New Ticket</a>
+        </header>
+        <main>
+            <section class="overview-section">
+                <div class="overview-header">
+                    <h2>Welcome, Alex!</h2>
+                    <a href="new-ticket.html" class="btn">Create New Ticket</a>
+                </div>
+                <div class="overview-cards">
+                    <div class="overview-card">
+                        <h3>My Robots</h3>
+                        <p>3 Robots Registered</p>
                     </div>
-                    <div class="overview-cards">
-                        <div class="overview-card">
-                            <h3>My Robots</h3>
-                            <p>3 Robots Registered</p>
-                        </div>
-                        <div class="overview-card">
-                            <h3>Open Tickets</h3>
-                            <p>2 Tickets Open</p>
-                        </div>
-                        <div class="overview-card">
-                            <h3>Closed Tickets</h3>
-                            <p>5 Tickets Closed</p>
-                        </div>
-                        <div class="overview-card">
-                            <h3>In Progress Tickets</h3>
-                            <p>1 Ticket In Progress</p>
-                        </div>
+                    <div class="overview-card">
+                        <h3>Open Tickets</h3>
+                        <p>2 Tickets Open</p>
                     </div>
-                </section>
-                <section class="tickets-section">
-                    <div class="tickets-header">
-                        <h2>My Tickets</h2>
-                        <div class="filter">
-                            <label for="status-filter">Filter by Status:</label>
-                            <select id="status-filter">
-                                <option value="all">All</option>
-                                <option value="open">Open</option>
-                                <option value="closed">Closed</option>
-                                <option value="in-progress">In Progress</option>
-                            </select>
-                        </div>
+                    <div class="overview-card">
+                        <h3>Closed Tickets</h3>
+                        <p>5 Tickets Closed</p>
                     </div>
-                    <div class="tickets-list">
-                        <div class="ticket-card open">
-                            <h3>Ticket #12345</h3>
-                            <p>Robot: RB-001</p>
-                            <p>Status: Open</p>
-                            <p>Issue: Robot not responding</p>
-                            <p>Created: 2024-06-01 </p>
-                            <a href="ticket-details.html">View Details</a>
-                        </div>
-                        <div class="ticket-card closed">
-                            <h3>Ticket #12344</h3>
-                            <p>Robot: RB-002</p>
-                            <p>Status: Closed</p>
-                            <p>Issue: Battery replacement</p>
-                            <p>Created: 2024-06-01 </p>
-                            <a href="ticket-details.html">View Details</a>
-                        </div>
-                        <div class="ticket-card in-progress">
-                            <h3>Ticket #12346</h3>
-                            <p>Robot: RB-003</p>
-                            <p>Status: In Progress</p>
-                            <p>Issue: Software update required</p>
-                            <p>Created: 2024-06-01 </p>
-                            <a href="ticket-details.html">View Details</a>
-                        </div>
+                    <div class="overview-card">
+                        <h3>In Progress Tickets</h3>
+                        <p>1 Ticket In Progress</p>
                     </div>
-                </section>
-            </div>
-        </div>
-    </main>
+                </div>
+            </section>
+            <section class="tickets-section">
+                <div class="tickets-header">
+                    <h2>My Tickets</h2>
+                    <div class="filter">
+                        <label for="status-filter">Filter by Status:</label>
+                        <select id="status-filter">
+                            <option value="all">All</option>
+                            <option value="open">Open</option>
+                            <option value="closed">Closed</option>
+                            <option value="in-progress">In Progress</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="table-wrapper">
+                    <table class="ticket-table">
+                        <thead>
+                            <tr>
+                                <th scope="col" data-i18n="table.no">No.</th>
+                                <th scope="col" data-i18n="table.subject">Subject</th>
+                                <th scope="col" data-i18n="table.robot">Robot</th>
+                                <th scope="col" data-i18n="table.status">Status</th>
+                                <th scope="col" data-i18n="table.priority">Priority</th>
+                                <th scope="col" data-i18n="table.updated">Updated</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1048</a></th>
+                                <td>Robot stops in the aisle</td>
+                                <td>Bella 2 <span class="robot-model">BellaBot</span></td>
+                                <td><span class="status-chip status-chip--in-progress">In progress</span></td>
+                                <td><span class="priority priority--critical">Critical</span></td>
+                                <td>Today, 09:12</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1045</a></th>
+                                <td>Battery does not fully charge</td>
+                                <td>Ketty 1 <span class="robot-model">KettyBot</span></td>
+                                <td><span class="status-chip status-chip--open">Open</span></td>
+                                <td><span class="priority priority--high">High</span></td>
+                                <td>Yesterday</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1036</a></th>
+                                <td>Noise from left wheel</td>
+                                <td>Bella 1 <span class="robot-model">BellaBot</span></td>
+                                <td><span class="status-chip status-chip--closed">Closed</span></td>
+                                <td><span class="priority priority--normal">Normal</span></td>
+                                <td>12/02/2026</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
 </body>
 
 </html>
