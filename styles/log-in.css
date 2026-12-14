@@ -125,16 +125,3 @@ footer {
     gap: 20px;
     padding: 0 40px;
 }
-
-input {
-    font-size: 1rem;
-    color: var(--color-text-light);
-    font-family: inherit;
-    font-weight: 400;
-}
-
-button {
-    font-size: 1rem;
-    font-family: inherit;
-    font-weight: 500;
-}
