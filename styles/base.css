@@ -55,3 +55,12 @@ select {
     font-family: inherit;
     font-weight: 400;
 }
+
+.btn {
+    background-color: var(--color-button);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--radius-button);
+    cursor: pointer;
+}
