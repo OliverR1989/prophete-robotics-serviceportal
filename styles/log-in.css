@@ -19,26 +19,6 @@ header {
     padding: 0 40px;
 }
 
-.header-buttons {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-}
-
-.sign-up-button {
-    background-color: var(--color-button);
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: var(--radius-button);
-    cursor: pointer;
-}
-
-.sign-up-button:hover {
-    background-color: var(--color-button-hover);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
 main {
     flex: 1;
     width: 100%;
