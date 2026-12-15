@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Overview - Prophete Robotics Service Portal</title>
+    <title>New Ticket - Prophete Robotics Service Portal</title>
     <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/typography.css">
@@ -63,48 +63,84 @@
                 <div class="new-ticket-card">
                     <h1>New Ticket</h1>
                     <form class="new-ticket-form">
-                        <label for="robot-id">Robot ID:</label>
-                        <select id="robot-id" name="robot-id" required>
-                            <option value="">Select a Robot</option>
-                            <option value="robot1">Robot 1</option>
-                            <option value="robot2">Robot 2</option>
-                            <option value="robot3">Robot 3</option>
-                        </select>
-                        <label for="issue-type">Issue Type:</label>
-                        <select id="issue-type" name="issue-type" required>
-                            <option value="">Select an Issue Type</option>
-                            <option value="hardware">Hardware</option>
-                            <option value="software">Software</option>
-                            <option value="network">Network</option>
-                        </select>
-                        <div class="priority">
-                            <p>Priority:</p>
-                            <label for="priority-low">
-                                <input type="radio" id="priority-low" name="priority" value="low" required>
-                                Low
-                            </label>
-                            <label for="priority-medium">
-                                <input type="radio" id="priority-medium" name="priority" value="medium">
-                                Medium
-                            </label>
-                            <label for="priority-high">
-                                <input type="radio" id="priority-high" name="priority" value="high">
-                                High
-                            </label>
+                        <div class="ticket-form-columns">
+                            <div class="ticket-form-left">
+                                <div class="form-field">
+                                    <label for="robot-id">Robot ID:</label>
+                                    <select id="robot-id" name="robot-id" required>
+                                        <option value="">Select a Robot</option>
+                                        <option value="robot1">Robot 1</option>
+                                        <option value="robot2">Robot 2</option>
+                                        <option value="robot3">Robot 3</option>
+                                    </select>
+                                </div>
+                                <div class="form-field">
+                                    <label for="issue-type">Issue Type:</label>
+                                    <select id="issue-type" name="issue-type" required>
+                                        <option value="">Select an Issue Type</option>
+                                        <option value="hardware">Hardware</option>
+                                        <option value="software">Software</option>
+                                        <option value="network">Network</option>
+                                    </select>
+                                </div>
+                                <div class="form-field">
+                                    <fieldset class="priority">
+                                        <legend>Priority:</legend>
+                                        <label for="priority-normal">
+                                            <input type="radio" id="priority-normal" name="priority" value="normal"
+                                                required>
+                                            Normal
+                                        </label>
+                                        <label for="priority-high">
+                                            <input type="radio" id="priority-high" name="priority" value="high">
+                                            High
+                                        </label>
+                                        <label for="priority-critical">
+                                            <input type="radio" id="priority-critical" name="priority" value="critical">
+                                            Critical
+                                        </label>
+                                    </fieldset>
+                                </div>
+                                <div class="form-field">
+                                    <label for="subject">Subject:</label>
+                                    <input type="text" id="subject" name="subject" required
+                                        placeholder="Enter the subject">
+                                </div>
+                                <div class="form-field">
+                                    <label for="issue-description">Issue Description:</label>
+                                    <textarea id="issue-description" name="issue-description" required
+                                        placeholder="Describe the issue"></textarea>
+                                </div>
+                                <div class="form-field">
+                                    <label for="error-code">Error Code (optional):</label>
+                                    <input type="text" id="error-code" name="error-code"
+                                        aria-describedby="error-code-hint">
+                                    <p id="error-code-hint">Note: Please provide the error code if available.</p>
+                                </div>
+                            </div>
+                            <div class="ticket-form-right">
+                                <div class="form-field">
+                                    <label for="attachments">Photos or video</label>
+                                    <input aria-describedby="attachments-hint" type="file" id="attachments" name="attachments" accept="image/*,video/mp4"
+                                        multiple>
+                                    <p id="attachments-hint">JPG, PNG or MP4, max. 20 MB per file</p>
+                                </div>
+                                <div class="form-field">
+                                    <label for="contact">Local contact person:</label>
+                                    <input autocomplete="name" type="text" id="contact" name="contact" required
+                                        placeholder="firstname and lastname">
+                                </div>
+                                <div class="form-field">
+                                    <label for="phone">phonenumber:</label>
+                                    <input autocomplete="tel" type="tel" id="phone" name="phone" required
+                                        placeholder="+49 123456789">
+                                </div>
+                            </div>
                         </div>
-                        <div class="subjekt">
-                            <label for="subject">Subject:</label>
-                            <input type="text" id="subject" name="subject" required placeholder="Enter the subject">
+                        <div class="ticket-form-footer">
+                            <a href="./overview.html" class="btn-secondary">Cancel</a>
+                            <button class="btn">Submit</button>
                         </div>
-                        <label for="issue-description">Issue Description:</label>
-                        <textarea id="issue-description" name="issue-description" required
-                            placeholder="Describe the issue"></textarea>
-                        <div class="error-code">
-                            <label for="error-code">Error Code:</label>
-                            <input type="text" id="error-code" name="error-code">
-                            <p>Note: Please provide the error code if available.</p>
-                        </div>
-                        
                     </form>
                 </div>
             </div>

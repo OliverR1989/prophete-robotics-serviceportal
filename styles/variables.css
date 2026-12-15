@@ -1,11 +1,14 @@
 :root {
     --color-button: #2563EB;
     --color-button-hover: #1d4ed8;
+    --color-button-secondary: #fdfdfd;
+    --color-button-secondary-hover: #b9b9b9;
     --color-background: #F6F7F9;
     --color-card: #FFFFFF;
     --color-error: #DC2626;
     --color-sidebar: #1E293B;
     --color-border: #CBD5E1;
+    --color-border-secondary: #000000;
     --color-text: #0F172A;
     --color-text-light: #475569;
     --color-sidebar-text: #FFFFFF;
