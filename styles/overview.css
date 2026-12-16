@@ -1,12 +1,3 @@
-main {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  padding: 2rem 2rem;
-  background-color: var(--color-background);
-  gap: 2rem;
-}
-
 .overview-section {
   width: 100%;
   display: flex;

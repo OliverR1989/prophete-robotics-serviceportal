@@ -28,9 +28,9 @@
         </nav>
         <div class="sidebar-footer">
             <div class="contact">
-                <p>Contact Support:</p>
+                <p>Contact Support</p>
                 <a href="tel:+1234567890">+1 (234) 567-890</a>
-                <a href="mailto:support@prophete-robotics.com">support@example.com</a>
+                <a href="mailto:support@example.com">support@example.com</a>
             </div>
             <div class="legal">
                 <a href="#">Privacy Policy</a>
@@ -49,7 +49,7 @@
                         <a class="btn" href="logout.html">Logout</a>
                     </div>
                     <div class="language-switcher">
-                        <label for="language-select">Language:</label>
+                        <label for="language-select">Language</label>
                         <select id="language-select">
                             <option value="en" selected>English</option>
                             <option value="de">Deutsch</option>
@@ -59,33 +59,35 @@
             </div>
         </header>
         <main>
-            <div class="main-wrapper">
-                <div class="new-ticket-card">
-                    <h1>New Ticket</h1>
-                    <form class="new-ticket-form">
-                        <div class="ticket-form-columns">
-                            <div class="ticket-form-left">
-                                <div class="form-field">
-                                    <label for="robot-id">Robot ID:</label>
-                                    <select id="robot-id" name="robot-id" required>
-                                        <option value="">Select a Robot</option>
-                                        <option value="robot1">Robot 1</option>
-                                        <option value="robot2">Robot 2</option>
-                                        <option value="robot3">Robot 3</option>
-                                    </select>
-                                </div>
-                                <div class="form-field">
-                                    <label for="issue-type">Issue Type:</label>
-                                    <select id="issue-type" name="issue-type" required>
-                                        <option value="">Select an Issue Type</option>
-                                        <option value="hardware">Hardware</option>
-                                        <option value="software">Software</option>
-                                        <option value="network">Network</option>
-                                    </select>
-                                </div>
-                                <div class="form-field">
-                                    <fieldset class="priority">
-                                        <legend>Priority:</legend>
+            <div class="new-ticket-card">
+                <h1>New Ticket</h1>
+                <form class="new-ticket-form">
+                    <div class="ticket-form-columns">
+                        <div class="ticket-form-left">
+                            <div class="form-field">
+                                <label for="robot-id">Robot*</label>
+                                <select id="robot-id" name="robot-id" required>
+                                    <option value="">Select a Robot</option>
+                                    <option value="bella-1">BellaBot</option>
+                                    <option value="bella-2">BellaBot</option>
+                                    <option value="ketty-1">KettyBot</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label for="issue-type">Issue Type*</label>
+                                <select id="issue-type" name="issue-type" required>
+                                    <option value="">Select an Issue Type</option>
+                                    <option value="navigation">Navigation</option>
+                                    <option value="battery">Battery</option>
+                                    <option value="Mechanics">Mechanics</option>
+                                    <option value="tray">Tray</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <fieldset class="priority">
+                                    <legend>Priority*</legend>
+                                    <div class="priority-options">
                                         <label for="priority-normal">
                                             <input type="radio" id="priority-normal" name="priority" value="normal"
                                                 required>
@@ -99,50 +101,51 @@
                                             <input type="radio" id="priority-critical" name="priority" value="critical">
                                             Critical
                                         </label>
-                                    </fieldset>
-                                </div>
-                                <div class="form-field">
-                                    <label for="subject">Subject:</label>
-                                    <input type="text" id="subject" name="subject" required
-                                        placeholder="Enter the subject">
-                                </div>
-                                <div class="form-field">
-                                    <label for="issue-description">Issue Description:</label>
-                                    <textarea id="issue-description" name="issue-description" required
-                                        placeholder="Describe the issue"></textarea>
-                                </div>
-                                <div class="form-field">
-                                    <label for="error-code">Error Code (optional):</label>
-                                    <input type="text" id="error-code" name="error-code"
-                                        aria-describedby="error-code-hint">
-                                    <p id="error-code-hint">Note: Please provide the error code if available.</p>
-                                </div>
+                                    </div>
+                                </fieldset>
                             </div>
-                            <div class="ticket-form-right">
-                                <div class="form-field">
-                                    <label for="attachments">Photos or video</label>
-                                    <input aria-describedby="attachments-hint" type="file" id="attachments" name="attachments" accept="image/*,video/mp4"
-                                        multiple>
-                                    <p id="attachments-hint">JPG, PNG or MP4, max. 20 MB per file</p>
-                                </div>
-                                <div class="form-field">
-                                    <label for="contact">Local contact person:</label>
-                                    <input autocomplete="name" type="text" id="contact" name="contact" required
-                                        placeholder="firstname and lastname">
-                                </div>
-                                <div class="form-field">
-                                    <label for="phone">phonenumber:</label>
-                                    <input autocomplete="tel" type="tel" id="phone" name="phone" required
-                                        placeholder="+49 123456789">
-                                </div>
+                            <div class="form-field">
+                                <label for="subject">Subject*</label>
+                                <input type="text" id="subject" name="subject" required placeholder="Enter the subject">
+                            </div>
+                            <div class="form-field">
+                                <label for="issue-description">Issue Description*</label>
+                                <textarea id="issue-description" name="issue-description" required
+                                    placeholder="Describe the issue"></textarea>
+                            </div>
+                            <div class="form-field">
+                                <label for="error-code">Error Code (optional)</label>
+                                <input type="text" id="error-code" name="error-code" aria-describedby="error-code-hint">
+                                <p id="error-code-hint">Note: Please provide the error code if available.</p>
                             </div>
                         </div>
-                        <div class="ticket-form-footer">
-                            <a href="./overview.html" class="btn-secondary">Cancel</a>
-                            <button class="btn">Submit</button>
+                        <div class="ticket-form-right">
+                            <div class="form-field">
+                                <label for="attachments">Photos or video</label>
+                                <input aria-describedby="attachments-hint" type="file" id="attachments"
+                                    name="attachments" accept="image/*,video/mp4" multiple>
+                                <p id="attachments-hint">JPG, PNG or MP4, max. 20 MB per file</p>
+                            </div>
+                            <div class="form-field">
+                                <label for="contact">Local contact person*</label>
+                                <input autocomplete="name" type="text" id="contact" name="contact" required
+                                    placeholder="first and last name">
+                            </div>
+                            <div class="form-field">
+                                <label for="phone">phone*</label>
+                                <input autocomplete="tel" type="tel" id="phone" name="phone" required
+                                    placeholder="+49 123456789">
+                            </div>
                         </div>
-                    </form>
-                </div>
+                    </div>
+                    <div class="ticket-form-footer">
+                        <p>* Required field</p>
+                        <p>If people are at risk, stop the robot with the emergency stop and call the support hotline.
+                        </p>
+                        <a href="./overview.html" class="btn btn-secondary">Cancel</a>
+                        <button class="btn">Send ticket</button>
+                    </div>
+                </form>
             </div>
         </main>
     </div>

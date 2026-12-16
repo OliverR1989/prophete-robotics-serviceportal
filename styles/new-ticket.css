@@ -1,0 +1,63 @@
+.new-ticket-card {
+    background-color: var(--color-card);
+    padding: 10px;
+    border-radius: var(--radius-card);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.ticket-form-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.new-ticket-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ticket-form-left {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ticket-form-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ticket-form-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+legend {
+    padding: 0;
+}
+
+.priority {
+    min-width: 0;
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.priority-options {
+    display: flex;
+    gap: 1rem;
+}
