@@ -19,6 +19,12 @@ header {
     padding: 0 40px;
 }
 
+.header-buttons {
+    display: flex;
+    gap: 1rem;
+    text-align: center;
+}
+
 main {
     flex: 1;
     width: 100%;
@@ -62,14 +68,6 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-}
-
-input[type="email"],
-input[type="password"] {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-button);
 }
 
 footer {

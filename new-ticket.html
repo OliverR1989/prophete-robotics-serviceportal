@@ -65,39 +65,40 @@
                     <div class="ticket-form-columns">
                         <div class="ticket-form-left">
                             <div class="form-field">
-                                <label for="robot-id">Robot*</label>
+                                <label for="robot-id">Robot<span class="required-star">*</span></label>
                                 <select id="robot-id" name="robot-id" required>
                                     <option value="">Select a Robot</option>
-                                    <option value="bella-1">BellaBot</option>
-                                    <option value="bella-2">BellaBot</option>
-                                    <option value="ketty-1">KettyBot</option>
+                                    <option value="bella-1">BellaBot-1</option>
+                                    <option value="bella-2">BellaBot-2</option>
+                                    <option value="ketty-1">KettyBot-1</option>
                                 </select>
                             </div>
                             <div class="form-field">
-                                <label for="issue-type">Issue Type*</label>
+                                <label for="issue-type">Issue Type<span class="required-star">*</span></label>
                                 <select id="issue-type" name="issue-type" required>
                                     <option value="">Select an Issue Type</option>
                                     <option value="navigation">Navigation</option>
                                     <option value="battery">Battery</option>
-                                    <option value="Mechanics">Mechanics</option>
+                                    <option value="display-software">Display / Software</option>
+                                    <option value="mechanics">Mechanics</option>
                                     <option value="tray">Tray</option>
                                     <option value="other">Other</option>
                                 </select>
                             </div>
                             <div class="form-field">
                                 <fieldset class="priority">
-                                    <legend>Priority*</legend>
+                                    <legend>Priority<span class="required-star">*</span></legend>
                                     <div class="priority-options">
-                                        <label for="priority-normal">
+                                        <label class="priority-normal" for="priority-normal">
                                             <input type="radio" id="priority-normal" name="priority" value="normal"
                                                 required>
                                             Normal
                                         </label>
-                                        <label for="priority-high">
+                                        <label class="priority-high" for="priority-high">
                                             <input type="radio" id="priority-high" name="priority" value="high">
                                             High
                                         </label>
-                                        <label for="priority-critical">
+                                        <label class="priority-critical" for="priority-critical">
                                             <input type="radio" id="priority-critical" name="priority" value="critical">
                                             Critical
                                         </label>
@@ -105,11 +106,11 @@
                                 </fieldset>
                             </div>
                             <div class="form-field">
-                                <label for="subject">Subject*</label>
+                                <label for="subject">Subject<span class="required-star">*</span></label>
                                 <input type="text" id="subject" name="subject" required placeholder="Enter the subject">
                             </div>
                             <div class="form-field">
-                                <label for="issue-description">Issue Description*</label>
+                                <label for="issue-description">Issue Description<span class="required-star">*</span></label>
                                 <textarea id="issue-description" name="issue-description" required
                                     placeholder="Describe the issue"></textarea>
                             </div>
@@ -121,29 +122,31 @@
                         </div>
                         <div class="ticket-form-right">
                             <div class="form-field">
-                                <label for="attachments">Photos or video</label>
-                                <input aria-describedby="attachments-hint" type="file" id="attachments"
+                                <label class="attachments" for="attachments">Photos or video<br>JPG, PNG or MP4, max. 20 MB per file</label>
+                                <input class="attachments-hint" aria-describedby="attachments-hint" type="file" id="attachments"
                                     name="attachments" accept="image/*,video/mp4" multiple>
-                                <p id="attachments-hint">JPG, PNG or MP4, max. 20 MB per file</p>
                             </div>
                             <div class="form-field">
-                                <label for="contact">Local contact person*</label>
+                                <label for="contact">Local contact person<span class="required-star">*</span></label>
                                 <input autocomplete="name" type="text" id="contact" name="contact" required
                                     placeholder="first and last name">
                             </div>
                             <div class="form-field">
-                                <label for="phone">phone*</label>
+                                <label for="phone">Phone<span class="required-star">*</span></label>
                                 <input autocomplete="tel" type="tel" id="phone" name="phone" required
                                     placeholder="+49 123456789">
                             </div>
+                            <p class="hind">If people are at risk, stop the robot with the emergency stop and call the
+                                support hotline.
+                            </p>
                         </div>
                     </div>
                     <div class="ticket-form-footer">
-                        <p>* Required field</p>
-                        <p>If people are at risk, stop the robot with the emergency stop and call the support hotline.
-                        </p>
-                        <a href="./overview.html" class="btn btn-secondary">Cancel</a>
-                        <button class="btn">Send ticket</button>
+                        <p class="hind">* Required field</p>
+                        <div class="ticket-form-btn">
+                            <a href="./overview.html" class="btn btn-secondary">Cancel</a>
+                            <button class="btn" type="submit">Send ticket</button>
+                        </div>
                     </div>
                 </form>
             </div>
