@@ -110,6 +110,18 @@ header {
     gap: 1rem;
 }
 
+.user-initials {
+    min-width: 50px;
+    min-height: 50px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-background);
+    border: 2px solid var(--color-border);
+
+}
+
 .language-switcher {
     display: flex;
     align-items: center;
