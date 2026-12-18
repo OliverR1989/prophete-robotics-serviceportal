@@ -14,7 +14,14 @@
     --color-sidebar-text: #FFFFFF;
     --color-sidebar-link: #999393;
     --color-sidebar-current-page: #334155;
+    --color-priority-bg-normal:beige;
+    --color-priority-bg-high:rgba(246, 246, 0, 0.58);
+    --color-priority-bg-critical:rgba(230, 127, 127, 0.656);
+    --color-priority-border-normal:wheat;
+    --color-priority-border-high:yellow;
+    --color-priority-border-critical:red;
 
+    --box-shadow:0 4px 8px rgba(0, 0, 0, 0.2);
 
     --radius-button: 10px;
     --radius-card: 10px;

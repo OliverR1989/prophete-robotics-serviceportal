@@ -32,12 +32,6 @@
     gap: 1rem;
 }
 
-.ticket-form-footer {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-
 .form-field {
     display: flex;
     flex-direction: column;
@@ -55,9 +49,43 @@
     display: flex;
     justify-content: center;
     gap: 1rem;
+    padding-top: 0.5rem;
 }
 
-.priority-normal {
+.normal {
+    border: 2px solid var(--color-priority-border-normal);
+    border-radius: var(--radius-card);
+    background-color: var(--color-priority-bg-normal);
+}
+
+.high {
+    border: 2px solid var(--color-priority-border-high);
+    border-radius: var(--radius-card);
+    background-color: var(--color-priority-bg-high);
+}
+
+.critical {
+    border: 2px solid var(--color-priority-border-critical);
+    border-radius: var(--radius-card);
+    background-color: var(--color-priority-bg-critical);
+}
+
+.normal:has(input:checked) {
+  border: 2px solid blue;
+  background-color: lightblue;
+}
+
+.high:has(input:checked) {
+  border: 2px solid blue;
+  background-color: lightblue;
+}
+
+.critical:has(input:checked) {
+  border: 2px solid blue;
+  background-color: lightblue;
+}
+
+.priority-btn {
     width: 200px;
     height: 50px;
     display: flex;
@@ -66,44 +94,10 @@
     justify-content: center;
 
     cursor: pointer;
-
-    border: 2px solid wheat;
-    border-radius: var(--radius-card);
-    background-color: beige;
-}
-
-.priority-high {
-    width: 200px;
-    height: 50px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-
-    cursor: pointer;
-
-    border: 2px solid yellow;
-    border-radius: var(--radius-card);
-    background-color: rgba(246, 246, 0, 0.58);
-}
-
-.priority-critical {
-    width: 200px;
-    height: 50px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-
-    cursor: pointer;
-
-    border: 2px solid red;
-    border-radius: var(--radius-card);
-    background-color: rgba(230, 127, 127, 0.656);
 }
 
 .attachments {
-    height: 250px;
+    height: 150px;
     border: 2px dotted var(--color-border);
     border-radius: var(--radius-card);
     display: flex;
@@ -113,8 +107,22 @@
     cursor: pointer;
 }
 
-.attachments-hint {
-    visibility: hidden;
+.attachments:hover {
+    background-color: var(--color-button-secondary-hover);
+    box-shadow: var(--box-shadow);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  overflow: hidden;
 }
 
 .ticket-form-footer {
@@ -122,10 +130,10 @@
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
+    gap: 1rem;
 }
 
 .ticket-form-btn {
-    width: 50%;
     display: flex;
     align-items: center;
     justify-content: center;

@@ -41,39 +41,28 @@ button {
     font-weight: 500;
 }
 
-input {
+input, select, textarea {
     height: 3rem;
     font-size: 1rem;
     font-family: inherit;
     font-weight: 400;
-    color: var(--color-text-light);
+    color: var(--color-text);
     border: 2px solid var(--color-border);
     border-radius: var(--radius-button);
     padding: 0 10px;
 }
 
-select {
-    height: 3rem;
-    font-size: 1rem;
-    font-family: inherit;
-    font-weight: 400;
-    color: var(--color-text-light);
-    border: 2px solid var(--color-border);
-    border-radius: var(--radius-button);
-    padding: 0 10px;
+textarea:focus-visible {
+  outline: 2px solid var(--color-button);
+  outline: 0.5rem;
 }
 
-textarea {
-    height: 3rem;
-    font-size: 1rem;
-    font-family: inherit;
-    font-weight: 400;
-    color: var(--color-text-light);
-    border: 2px solid var(--color-border);
-    border-radius: var(--radius-button);
-    padding: 10px 10px;
-    min-height: 100px;
-    resize: vertical;
+input:focus-visible {
+  outline: 2px solid var(--color-button);
+}
+
+select:focus-visible {
+  outline: 2px solid var(--color-button);
 }
 
 .btn {
@@ -89,31 +78,40 @@ textarea {
 
 .btn:hover {
     background-color: var(--color-button-hover);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--box-shadow);
 }
 
 .btn-secondary {
     background-color: var(--color-button-secondary);
-    color: black;
-    border: 2px solid black;
+    color: var(--color-text);
+    border: 2px solid var(--color-border);
 }
 
 .btn-secondary:hover {
     background-color: var(--color-button-secondary-hover);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    box-shadow: var(--box-shadow);
 }
 
-.hind {
-    height: 2rem;
+.safety-note {
     display: flex;
     align-items: center;
-    padding: 0 10px;
-    border: 2px solid red;
+    padding: 10px;
+    border: 2px solid var(--color-priority-border-critical);
     border-radius: var(--radius-card);
-    background-color: rgba(215, 108, 108, 0.613);
-    color: red;
+    background-color: var(--color-priority-bg-critical);
+    color: var(--color-text-light);
+    font-size: 0.875rem;
 }
 
 .required-star {
     color: red;
+}
+
+.visually-hidden {
+    visibility: hidden;
+}
+
+.field-hint, .required-note {
+    font-size: 0.875rem;
+    color: var(--color-text-light);
 }

@@ -89,16 +89,16 @@
                                 <fieldset class="priority">
                                     <legend>Priority<span class="required-star">*</span></legend>
                                     <div class="priority-options">
-                                        <label class="priority-normal" for="priority-normal">
+                                        <label class="priority-btn normal" for="priority-normal">
                                             <input type="radio" id="priority-normal" name="priority" value="normal"
                                                 required>
                                             Normal
                                         </label>
-                                        <label class="priority-high" for="priority-high">
+                                        <label class="priority-btn high" for="priority-high">
                                             <input type="radio" id="priority-high" name="priority" value="high">
                                             High
                                         </label>
-                                        <label class="priority-critical" for="priority-critical">
+                                        <label class="priority-btn critical" for="priority-critical">
                                             <input type="radio" id="priority-critical" name="priority" value="critical">
                                             Critical
                                         </label>
@@ -110,21 +110,23 @@
                                 <input type="text" id="subject" name="subject" required placeholder="Enter the subject">
                             </div>
                             <div class="form-field">
-                                <label for="issue-description">Issue Description<span class="required-star">*</span></label>
+                                <label for="issue-description">Issue Description<span
+                                        class="required-star">*</span></label>
                                 <textarea id="issue-description" name="issue-description" required
                                     placeholder="Describe the issue"></textarea>
                             </div>
                             <div class="form-field">
                                 <label for="error-code">Error Code (optional)</label>
                                 <input type="text" id="error-code" name="error-code" aria-describedby="error-code-hint">
-                                <p id="error-code-hint">Note: Please provide the error code if available.</p>
+                                <p id="error-code-hint" class="field-hint">Note: Please provide the error code if available.</p>
                             </div>
                         </div>
                         <div class="ticket-form-right">
                             <div class="form-field">
-                                <label class="attachments" for="attachments">Photos or video<br>JPG, PNG or MP4, max. 20 MB per file</label>
-                                <input class="attachments-hint" aria-describedby="attachments-hint" type="file" id="attachments"
-                                    name="attachments" accept="image/*,video/mp4" multiple>
+                                <label class="attachments" for="attachments">Photos or video</label>
+                                <p id="attachment" class="field-hint">JPG, PNG or MP4, max. 20 MB per file</p>
+                                <input class="visually-hidden" aria-describedby="attachments-hint" type="file"
+                                    id="attachments" name="attachments" accept="image/*,video/mp4" multiple>
                             </div>
                             <div class="form-field">
                                 <label for="contact">Local contact person<span class="required-star">*</span></label>
@@ -136,13 +138,13 @@
                                 <input autocomplete="tel" type="tel" id="phone" name="phone" required
                                     placeholder="+49 123456789">
                             </div>
-                            <p class="hind">If people are at risk, stop the robot with the emergency stop and call the
+                            <p class="safety-note">If people are at risk, stop the robot with the emergency stop and call the
                                 support hotline.
                             </p>
                         </div>
                     </div>
                     <div class="ticket-form-footer">
-                        <p class="hind">* Required field</p>
+                        <p class="required-note"><span class="required-star">*</span> Required field</p>
                         <div class="ticket-form-btn">
                             <a href="./overview.html" class="btn btn-secondary">Cancel</a>
                             <button class="btn" type="submit">Send ticket</button>
