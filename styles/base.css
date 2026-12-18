@@ -41,8 +41,8 @@ button {
     font-weight: 500;
 }
 
-input, select, textarea {
-    height: 3rem;
+input:not([type="radio"]):not([type="checkbox"]):not([type="file"]), select, textarea {
+    min-height: 3rem;
     font-size: 1rem;
     font-family: inherit;
     font-weight: 400;
@@ -53,7 +53,7 @@ input, select, textarea {
 }
 
 textarea {
-    min-height: 3rem;
+    min-height: 4rem;
     padding: 10px;
     resize: vertical;
 }
