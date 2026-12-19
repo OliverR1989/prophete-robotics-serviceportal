@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Overview - Prophete Robotics Service Portal</title>
+    <title>New Ticket - Prophete Robotics Service Portal</title>
     <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/typography.css">
@@ -61,95 +61,93 @@
         </header>
         <main>
             <div class="main-header">
-                <a href="overview.html">back to Overview</a>
-                <p>T-1048</p>
+                <a class="to-overview btn" href="overview.html">Back to Overview</a>
+                <p class="ticket-number">T-1048</p>
                 <h1>Robot stops in the aisle</h1>
                 <div class="status-priority">
                     <p><span class="status-chip status-chip--in-progress">In progress</span></p>
                     <p><span class="priority priority--critical">Critical</span></p>
                 </div>
             </div>
-            <div class="main-containt">
+            <div class="main-content">
                 <section>
                     <article>
                         <div class="message">
                             <div class="message-header">
-                                <p class="user">Gasthaus Zur Linde</p>
-                                <p class="date">11.12.2026, 07:45</p>
+                                <p class="message-user"><strong>Gasthaus Zur Linde</strong></p>
+                                <p class="message-date">19.12.2026, 07:45</p>
                             </div>
                             <div class="message-main-content">
                                 <p class="message-text">
-                                    Bella 2 bleibt seit heute Morgen immer an derselben Stelle zwischen Tisch 4 und 5
-                                    stehen und meldet „Pfad blockiert“. Der Gang ist frei.
+                                    Since this morning, Bella 2 keeps stopping at the same spot between tables 4 and 5
+                                    and reports 'Path blocked.' The aisle is clear.
                                 </p>
                                 <a href="#" class="message-attachment">fehler_gang_tisch4.jpg</a>
                             </div>
                         </div>
-                        <div class="ticket-footer">
-                            <p class="ticket-status">Ticket created</p>
-                            <p class="ticket-procress">Open</p>
-                            <p class="ticket-date">01.01.2025</p>
-                        </div>
                     </article>
-                    <div class="creat-new-message">
-                        <div class="new-message-header">
-                            <p>write an answer</p>
-                        </div>
+                    <div class="ticket-footer">
+                        <p class="ticket-status">Ticket created</p>
+                        <p class="ticket-process">Open</p>
+                        <p class="ticket-date">19.12.2026</p>
+                    </div>
+                    <form class="create-new-message">
                         <div class="new-message-main-content">
-                            <textarea id="new-message" name="new-message"
-                                placeholder="Your message to oure Service-Team"></textarea>
+                            <label for="write-answer">Write an answer</label>
+                            <textarea id="write-answer" name="write-answer"
+                                placeholder="please write an answer"></textarea>
                         </div>
                         <div class="new-message-footer">
                             <a href="#">attachment</a>
-                            <button class="send-message btn">Send</button>
+                            <button type="submit" class="send-message btn">Send</button>
                         </div>
-                    </div>
+                    </form>
                 </section>
                 <aside>
                     <div class="ticket-details card">
                         <h2>Details</h2>
-                        <div class="details status">
-                            <p>Status</p>
-                            <p>in progress</p>
-                        </div>
-                        <div class="details priority">
-                            <p>Priority</p>
-                            <p>High</p>
-                        </div>
-                        <div class="details category">
-                            <p>Category</p>
-                            <p>Software</p>
-                        </div>
-                        <div class="details created">
-                            <p>created</p>
-                            <p>11.12.2024</p>
-                        </div>
-                        <div class="details responsible">
-                            <p>responsible</p>
-                            <p>Service-Team</p>
-                        </div>
+                        <dl>
+                            <dt>Status</dt>
+                            <dd><span class="status-chip status-chip--in-progress">in progress</span></dd>
+                        </dl>
+                        <dl>
+                            <dt>Priority</dt>
+                            <dd><span class="priority priority--critical">Critical</span></dd>
+                        </dl>
+                        <dl>
+                            <dt>Category</dt>
+                            <dd>Software</dd>
+                        </dl>
+                        <dl>
+                            <dt>created</dt>
+                            <dd>19.12.2026</dd>
+                        </dl>
+                        <dl>
+                            <dt>responsible</dt>
+                            <dd>Service-Team</dd>
+                        </dl>
                     </div>
                     <div class="ticket-robot card">
                         <h2>Robot</h2>
-                        <div class="robot name">
-                            <p>Name</p>
-                            <p>Bella1</p>
-                        </div>
-                        <div class="robot model">
-                            <p>Model</p>
-                            <p>BellaBot</p>
-                        </div>
-                        <div class="robot serialnumber">
-                            <p>Serialnumber</p>
-                            <p>123456789</p>
-                        </div>
-                        <div class="robot location">
-                            <p>Location</p>
-                            <p>Caritas</p>
-                        </div>
-                        <a class="my-robot btn" href="my-robots.html">my Robots</a>
+                        <dl>
+                            <dt>Name</dt>
+                            <dd>Bella2</dd>
+                        </dl>
+                        <dl>
+                            <dt>Model</dt>
+                            <dd>BellaBot</dd>
+                        </dl>
+                        <dl>
+                            <dt>Serialnumber</dt>
+                            <dd>123456789</dd>
+                        </dl>
+                        <dl>
+                            <dt>Location</dt>
+                            <dd>Caritas</dd>
+                        </dl>
+                        <a class="my-robot btn" href="my-robots.html">My Robots</a>
                     </div>
-                    <button class="ticket-close btn">Issus solved - Ticket close</button>
+                    <button type="submit" class="ticket-close btn">Issues solved - Ticket close</button>
                 </aside>
             </div>
         </main>
