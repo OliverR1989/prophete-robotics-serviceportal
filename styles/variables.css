@@ -19,12 +19,12 @@
     --color-priority-bg-normal: beige;
     --color-priority-bg-high: rgba(246, 246, 0, 0.58);
     --color-priority-bg-critical: rgba(230, 127, 127, 0.656);
-    --color-priority--online: green;
-    --color-priority--maintenance: yellow;
-    --color-priority--disturbance: red;
-    --color-priority--bg-online: rgba(0, 128, 0, 0.478);
-    --color-priority--bg-maintenance: rgba(150, 150, 48, 0.478);
-    --color-priority--bg-disturbance: rgba(255, 0, 0, 0.514);
+    --color-priority-online: #166534;
+    --color-priority-maintenance: #92400E;
+    --color-priority-disturbance: #991B1B;
+    --color-priority-bg-online: #DCFCE7;
+    --color-priority-bg-maintenance: #FEF3C7;
+    --color-priority-bg-disturbance: #FEE2E2;
     --color-priority-border-normal: wheat;
     --color-priority-border-high: yellow;
     --color-priority-border-critical: red;

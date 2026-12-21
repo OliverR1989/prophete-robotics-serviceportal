@@ -41,7 +41,9 @@ button {
     font-weight: 500;
 }
 
-input:not([type="radio"]):not([type="checkbox"]):not([type="file"]), select, textarea {
+input:not([type="radio"]):not([type="checkbox"]):not([type="file"]),
+select,
+textarea {
     min-height: 3rem;
     font-size: 1rem;
     font-family: inherit;
@@ -58,9 +60,11 @@ textarea {
     resize: vertical;
 }
 
-textarea:focus-visible, input:focus-visible, select:focus-visible {
-  outline: 2px solid var(--color-button);
-  outline-offset: 0.2rem;
+textarea:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--color-button);
+    outline-offset: 0.2rem;
 }
 
 .btn {
@@ -83,6 +87,11 @@ textarea:focus-visible, input:focus-visible, select:focus-visible {
     background-color: var(--color-button-secondary);
     color: var(--color-text);
     border: 2px solid var(--color-border);
+    padding: 10px 20px;
+    border-radius: var(--radius-button);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
 }
 
 .btn-secondary:hover {
@@ -107,19 +116,20 @@ textarea:focus-visible, input:focus-visible, select:focus-visible {
 
 
 .visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  border: 0;
-  padding: 0;
-  white-space: nowrap;
-  clip: rect(0 0 0 0);
-  clip-path: inset(100%);
-  overflow: hidden;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip: rect(0 0 0 0);
+    clip-path: inset(100%);
+    overflow: hidden;
 }
 
-.field-hint, .required-note {
+.field-hint,
+.required-note {
     font-size: 0.875rem;
     color: var(--color-text-light);
 }

@@ -142,11 +142,18 @@ aside {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    padding: 4px;
     border-bottom: 1px solid var(--color-border);
 }
 
 .information-card:last-child {
     border-bottom: none;
+}
+
+dl {
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
 }
 
 dt {
