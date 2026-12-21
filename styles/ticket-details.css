@@ -30,7 +30,7 @@ section {
     gap: 1rem;
 }
 
-.service-massage {
+.service-message {
     display: flex;
     flex-direction: column;
     padding: 10px;
@@ -41,7 +41,7 @@ section {
     box-shadow: var(--box-shadow);
 }
 
-.customer-massage {
+.customer-message {
     display: flex;
     flex-direction: column;
     padding: 10px;
@@ -88,7 +88,7 @@ section {
     box-shadow: var(--box-shadow);
 }
 
-.ticket-footer p {
+.timeline-event p {
     font-size: 0.75rem;
     color: var(--color-text-light);
 }
