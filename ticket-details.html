@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Ticket - Prophete Robotics Service Portal</title>
+    <title>Ticket details - Prophete Robotics Service Portal</title>
     <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/typography.css">
@@ -71,10 +71,10 @@
             </div>
             <div class="main-content">
                 <section>
-                    <article>
+                    <article class="customer-massage">
                         <div class="message">
                             <div class="message-header">
-                                <p class="message-user"><strong>Gasthaus Zur Linde</strong></p>
+                                <p class="message-user">Gasthaus Zur Linde</p>
                                 <p class="message-date">19.12.2026, 07:45</p>
                             </div>
                             <div class="message-main-content">
@@ -86,11 +86,39 @@
                             </div>
                         </div>
                     </article>
-                    <div class="ticket-footer">
-                        <p class="ticket-status">Ticket created</p>
-                        <p class="ticket-process">Open</p>
-                        <p class="ticket-date">19.12.2026</p>
+                    <div class="timeline-event">
+                        <p class="ticket-status">Ticket created - Open - 19.12.2026</p>
                     </div>
+                    <article class="service-massage">
+                        <div class="message">
+                            <div class="message-header">
+                                <p class="message-user">Service-Team</p>
+                                <p class="message-date">19.12.2026, 08:46</p>
+                            </div>
+                            <div class="message-main-content">
+                                <p class="message-text">
+                                    Thanks for the photo. Please clean the sensors at the bottom of the front and
+                                    restart the robot. Let us know real quick if the error continues after that.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="timeline-event">
+                        <p class="ticket-status">Status changed - in Progress - 19.12.2026, 8:46</p>
+                    </div>
+                    <article class="customer-massage">
+                        <div class="message">
+                            <div class="message-header">
+                                <p class="message-user">Gasthaus Zur Linde</p>
+                                <p class="message-date">19.12.2026, 07:45</p>
+                            </div>
+                            <div class="message-main-content">
+                                <p class="message-text">
+                                    Sensors cleaned and restarted. The error still occurs.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
                     <form class="create-new-message">
                         <div class="new-message-main-content">
                             <label for="write-answer">Write an answer</label>
@@ -98,56 +126,60 @@
                                 placeholder="please write an answer"></textarea>
                         </div>
                         <div class="new-message-footer">
-                            <a href="#">attachment</a>
+                            <div class="form-field">
+                                <label class="attachments" for="attachments">Attach file</label>
+                                <input class="visually-hidden" aria-describedby="attachments-hint" type="file"
+                                    id="attachments" name="attachments" accept="image/*,video/mp4" multiple>
+                            </div>
                             <button type="submit" class="send-message btn">Send</button>
                         </div>
                     </form>
                 </section>
                 <aside>
-                    <div class="ticket-details card">
+                    <dl class="ticket-details card">
                         <h2>Details</h2>
-                        <dl>
+                        <div class="information-card">
                             <dt>Status</dt>
-                            <dd><span class="status-chip status-chip--in-progress">in progress</span></dd>
-                        </dl>
-                        <dl>
+                            <dd><span class="status-chip status-chip--in-progress">In progress</span></dd>
+                        </div>
+                        <div class="information-card">
                             <dt>Priority</dt>
                             <dd><span class="priority priority--critical">Critical</span></dd>
-                        </dl>
-                        <dl>
+                        </div>
+                        <div class="information-card">
                             <dt>Category</dt>
-                            <dd>Software</dd>
-                        </dl>
-                        <dl>
-                            <dt>created</dt>
+                            <dd>Navigation</dd>
+                        </div>
+                        <div class="information-card">
+                            <dt>Created</dt>
                             <dd>19.12.2026</dd>
-                        </dl>
-                        <dl>
-                            <dt>responsible</dt>
+                        </div>
+                        <div class="information-card">
+                            <dt>Responsible</dt>
                             <dd>Service-Team</dd>
-                        </dl>
-                    </div>
-                    <div class="ticket-robot card">
+                        </div>
+                    </dl>
+                    <dl class="ticket-robot card">
                         <h2>Robot</h2>
-                        <dl>
+                        <div class="information-card">
                             <dt>Name</dt>
                             <dd>Bella2</dd>
-                        </dl>
-                        <dl>
+                        </div>
+                        <div class="information-card">
                             <dt>Model</dt>
                             <dd>BellaBot</dd>
-                        </dl>
-                        <dl>
-                            <dt>Serialnumber</dt>
+                        </div>
+                        <div class="information-card">
+                            <dt>Serial number</dt>
                             <dd>123456789</dd>
-                        </dl>
-                        <dl>
+                        </div>
+                        <div class="information-card">
                             <dt>Location</dt>
                             <dd>Caritas</dd>
-                        </dl>
+                        </div>
                         <a class="my-robot btn" href="my-robots.html">My Robots</a>
-                    </div>
-                    <button type="submit" class="ticket-close btn">Issues solved - Ticket close</button>
+                    </dl>
+                    <button type="button" class="ticket-close btn">Issues solved - close ticket</button>
                 </aside>
             </div>
         </main>
