@@ -43,16 +43,21 @@
                             <label for="company">Company<span class="required-star">*</span></label>
                             <input type="text" autocomplete="organization" id="company" name="company" required
                                 placeholder="Enter the Company">
-                            <label aria-describedby="customer-number-hint" for="customer-number">Customer number (optional)</label>
-                            <input type="text" id="customer-number" name="customer-number"
-                                placeholder="Enter the Customer number">
-                            <p id="customer-number-hint" class="field-hint">It's stated on your service contract.</p>
+                        </div>
+                        <div class="form-field">
+                            <label for="customer-number">Customer number (optional)</label>
+                            <input aria-describedby="customer-number-hint" type="text" id="customer-number"
+                                name="customer-number" placeholder="Enter the Customer number">
+                            <p id="customer-number-hint" class="field-hint">It's stated on your service contract.
+                            </p>
                         </div>
                         <div class="form-field">
                             <label for="contact">Contact Person<span class="required-star">*</span></label>
                             <input type="text" autocomplete="name" id="contact" name="contact" required
                                 placeholder="Enter the Contact Person">
-                            <label for="phone">Phone Number<span class="required-star">*</span></label>
+                        </div>
+                        <div class="form-field"> <label for="phone">Phone Number<span
+                                    class="required-star">*</span></label>
                             <input type="tel" autocomplete="tel" id="phone" name="phone" required
                                 placeholder="Enter the Phone Number">
                         </div>
@@ -60,6 +65,8 @@
                             <label for="email">E-Mail<span class="required-star">*</span></label>
                             <input type="email" autocomplete="email" id="email" name="email" required
                                 placeholder="name@company.com">
+                        </div>
+                        <div class="form-field">
                             <label for="location">Location<span class="required-star">*</span></label>
                             <input type="text" autocomplete="street-address" id="location" name="location" required
                                 placeholder="Enter the Location">
@@ -68,15 +75,18 @@
                             <label for="password">Password<span class="required-star">*</span></label>
                             <input type="password" autocomplete="new-password" minlength="8" id="password"
                                 name="password" required placeholder="Enter the Password">
-                            <label for="repeat-password">Repeat Password<span class="required-star">*</span></label>
-                            <input class="input-error" aria-invalid="true" aria-describedby="repeat-password-error" type="password" autocomplete="new-password" minlength="8" id="repeat-password"
-                                name="repeat-password" required placeholder="Repeat the Password">
-                                <p class="field-error" id="repeat-password-error">The passwords don't match.</p>
                         </div>
-                    </div>  
+                        <div class="form-field">
+                            <label for="repeat-password">Repeat Password<span class="required-star">*</span></label>
+                            <input class="input-error" aria-invalid="true" aria-describedby="repeat-password-error"
+                                type="password" autocomplete="new-password" minlength="8" id="repeat-password"
+                                name="repeat-password" required placeholder="Repeat the Password">
+                            <p class="field-error" id="repeat-password-error">The passwords don't match.</p>
+                        </div>
+                    </div>
                     <div class="privacy-policy">
-                        <input type="checkbox" id="privacy-policy" name="privacy-policy">
-                        <label required for="privacy-policy">I have read the <a href="#">privacy policy</a> and
+                        <input required type="checkbox" id="privacy-policy" name="privacy-policy">
+                        <label for="privacy-policy">I have read the <a href="#">privacy policy</a> and
                             accept
                             it.<span class="required-star">*</span></label>
                     </div>

@@ -25,13 +25,6 @@
     gap: 1.5rem;
 }
 
-.left-register, .right-register {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 1rem;
-}
-
 .form-field {
     display: flex;
     flex-direction: column;
