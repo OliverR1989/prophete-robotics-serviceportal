@@ -128,3 +128,12 @@ select:focus-visible {
     font-size: 0.875rem;
     color: var(--color-text-light);
 }
+
+.input-error {
+    border: 2px solid var(--color-error);
+}
+
+.field-error {
+    color: var(--color-error);
+    font-size: 0.875rem;
+}

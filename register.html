@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/typography.css">
     <link rel="stylesheet" href="./styles/base.css">
+    <link rel="stylesheet" href="./styles/auth.css">
     <link rel="stylesheet" href="./styles/register.css">
 </head>
 
@@ -20,7 +21,7 @@
                 <p>Welcome to the Service Portal</p>
             </div>
             <div class="header-buttons">
-                <a class="btn" href="./index.html">Sign up</a>
+                <a class="btn" href="./index.html">Log in</a>
                 <div class="language-switcher">
                     <label for="language-select">Language:</label>
                     <select id="language-select">
@@ -34,63 +35,54 @@
     <main>
         <div class="main-wrapper">
             <div class="register-card">
-                <h1>Create a Account</h1>
+                <h1>Create an account</h1>
                 <p>We’ll check your information and then activate the account.</p>
                 <form class="register-form">
                     <div class="register-wrapper">
-                        <div class="left-register">
-                            <div class="form-field">
-                                <label for="firma">Firma<span class="required-star">*</span></label>
-                                <input type="text" id="firma" name="firma" required placeholder="Enter the Firma">
-                            </div>
-                            <div class="form-field">
-                                <label for="contact">Contact Person<span class="required-star">*</span></label>
-                                <input type="text" id="contact" name="contact" required
-                                    placeholder="Enter the Contact Person">
-                            </div>
-                            <div class="form-field">
-                                <label for="email">E-Mail<span class="required-star">*</span></label>
-                                <input type="email" id="email" name="email" required placeholder="Enter the E-Mail">
-                            </div>
-                            <div class="form-field">
-                                <label for="password">Password<span class="required-star">*</span></label>
-                                <input type="text" id="password" name="password" required
-                                    placeholder="Enter the Password">
-                            </div>
-
+                        <div class="form-field">
+                            <label for="company">Company<span class="required-star">*</span></label>
+                            <input type="text" autocomplete="organization" id="company" name="company" required
+                                placeholder="Enter the Company">
+                            <label aria-describedby="customer-number-hint" for="customer-number">Customer number (optional)</label>
+                            <input type="text" id="customer-number" name="customer-number"
+                                placeholder="Enter the Customer number">
+                            <p id="customer-number-hint" class="field-hint">It's stated on your service contract.</p>
                         </div>
-                        <div class="right-register">
-                            <div class="form-field">
-                                <label for="Customernumber">Customernumber</label>
-                                <input type="text" id="Customernumber" name="Customernumber"
-                                    placeholder="Enter the Customernumber">
-                                <p class="hint">It's stated on your service contract.</p>
-                            </div>
-                            <div class="form-field">
-                                <label for="telefon">Telefon Number<span class="required-star">*</span></label>
-                                <input type="text" id="telefon" name="telefon" required
-                                    placeholder="Enter the Telefon Number">
-                            </div>
-                            <div class="form-field">
-                                <label for="location">Location<span class="required-star">*</span></label>
-                                <input type="text" id="location" name="location" required
-                                    placeholder="Enter the Location">
-                            </div>
-                            <div class="form-field">
-                                <label for="repeat-password">Repeat Password<span class="required-star">*</span></label>
-                                <input type="text" id="repeat-password" name="repeat-password" required
-                                    placeholder="Repeat the Password">
-                            </div>
+                        <div class="form-field">
+                            <label for="contact">Contact Person<span class="required-star">*</span></label>
+                            <input type="text" autocomplete="name" id="contact" name="contact" required
+                                placeholder="Enter the Contact Person">
+                            <label for="phone">Phone Number<span class="required-star">*</span></label>
+                            <input type="tel" autocomplete="tel" id="phone" name="phone" required
+                                placeholder="Enter the Phone Number">
                         </div>
-                    </div>
+                        <div class="form-field">
+                            <label for="email">E-Mail<span class="required-star">*</span></label>
+                            <input type="email" autocomplete="email" id="email" name="email" required
+                                placeholder="name@company.com">
+                            <label for="location">Location<span class="required-star">*</span></label>
+                            <input type="text" autocomplete="street-address" id="location" name="location" required
+                                placeholder="Enter the Location">
+                        </div>
+                        <div class="form-field">
+                            <label for="password">Password<span class="required-star">*</span></label>
+                            <input type="password" autocomplete="new-password" minlength="8" id="password"
+                                name="password" required placeholder="Enter the Password">
+                            <label for="repeat-password">Repeat Password<span class="required-star">*</span></label>
+                            <input class="input-error" aria-invalid="true" aria-describedby="repeat-password-error" type="password" autocomplete="new-password" minlength="8" id="repeat-password"
+                                name="repeat-password" required placeholder="Repeat the Password">
+                                <p class="field-error" id="repeat-password-error">The passwords don't match.</p>
+                        </div>
+                    </div>  
                     <div class="privacy-policy">
                         <input type="checkbox" id="privacy-policy" name="privacy-policy">
-                        <label for="privacy-policy">I have read the <a href="#">privacy policy</a> and accept it.</label>
+                        <label required for="privacy-policy">I have read the <a href="#">privacy policy</a> and
+                            accept
+                            it.<span class="required-star">*</span></label>
                     </div>
-                    <p></p>
                     <div class="register-footer">
-                        <p>Already registered? <a class="btn" href="./index.html">Log in</a></p>
-                        <a class="btn">Register</a>
+                        <a href="./index.html">Already registered? Log in</a>
+                        <button class="btn" type="submit">Create account</button>
                     </div>
                 </form>
             </div>
