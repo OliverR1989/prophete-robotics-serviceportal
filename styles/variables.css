@@ -3,9 +3,11 @@
     --color-button-hover: #1d4ed8;
     --color-button-secondary: #fdfdfd;
     --color-button-secondary-hover: #b9b9b9;
+
     --color-background: #F6F7F9;
     --color-background-secondary: #c4c1c1ae;
     --color-bg-message-customer: #8aaefbb3;
+    
     --color-card: #FFFFFF;
     --color-error: #DC2626;
     --color-sidebar: #1E293B;
@@ -16,6 +18,7 @@
     --color-sidebar-text: #FFFFFF;
     --color-sidebar-link: #999393;
     --color-sidebar-current-page: #334155;
+
     --color-priority-bg-normal: beige;
     --color-priority-bg-high: rgba(246, 246, 0, 0.58);
     --color-priority-bg-critical: rgba(230, 127, 127, 0.656);
@@ -28,6 +31,28 @@
     --color-priority-border-normal: wheat;
     --color-priority-border-high: yellow;
     --color-priority-border-critical: red;
+
+    --color-admin-sidebar-bg: #0F172A;
+    --color-admin-sidebar-active-menu: #1E3A8A;
+    --color-admin-sidebar-text: #FFFFFF;
+    --color-admin-sidebar-hint-text: #94A3B8;
+    --color-admin-sidebar-logo-bg: #F59E0B;
+    --color-admin-sidebar-logo-text: #0F172A;
+    --color-admin-header-bg: #F1F5F9;
+    --color-admin-header-avatar: #0F172A;
+    --color-admin-header-avatar-text: #FFFFFF;
+    --color-admin-button-border: #B45309;
+    --color-admin-button-bg: #FFFBEB;
+    --color-admin-button-text: #92400E;
+    --color-admin-internal-message-bg: #FFFBEB;
+    --color-admin-internal-message-border: #F59E0B;
+    --color-admin-internal-message-text: #92400E;
+    --color-admin-internal-message-bg: #FFFBEB;
+    --color-admin-number-unassigned: #B45309;
+    --color-admin-number-open: #0F172A;
+    --color-admin-number-progress: #1E40AF;
+    --color-admin-number-waiting: #5B21B6;
+    --color-admin-number-critical: #DC2626;
 
     --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 

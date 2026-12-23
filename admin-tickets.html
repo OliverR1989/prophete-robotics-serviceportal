@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All tickets - Prophete Robotics Service Portal</title>
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/typography.css">
+    <link rel="stylesheet" href="./styles/base.css">
+    <link rel="stylesheet" href="./styles/layout.css">
+    <link rel="stylesheet" href="./styles/components.css">
+    <link rel="stylesheet" href="./styles/admin.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <p>Prophete Robotics</p>
+            <p class="service-logo">Service-Team</p>
+        </div>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="admin-tickets.html" aria-current="page">All tickets</a></li>
+                <li><a href="admin-customer.html">Customer & Robots</a></li>
+                <li><a href="#">Einsatzplan</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="page">
+        <header>
+            <div class="header-wrapper">
+                <p>Admin-Section</p>
+                <div class="header-right">
+                    <div class="user-info">
+                        <div class="user-initials">OR</div>
+                        <p>Oliver Rittinghaus</p>
+                        <a class="btn" href="logout.html">Logout</a>
+                    </div>
+                    <div class="language-switcher">
+                        <label for="language-select">Language:</label>
+                        <select id="language-select">
+                            <option value="en" selected>English</option>
+                            <option value="de">Deutsch</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <section class="overview-section">
+                <div class="overview-header">
+                    <div class="welcome-message">
+                        <h1>All tickets</h1>
+                        <p>Welcome, Oliver!</p>
+                    </div>
+                </div>
+                <div class="overview-cards">
+                    <div class="overview-card">
+                        <p><span class="card-number">2</span><br> Not assigned</p>
+                    </div>
+                    <div class="overview-card">
+                        <p><span class="card-number">3</span><br> Open</p>
+                    </div>
+                    <div class="overview-card">
+                        <p><span class="card-number">1</span><br> In Progress</p>
+                    </div>
+                    <div class="overview-card">
+                        <p><span class="card-number">1</span><br> Waiting for Customer</p>
+                    </div>
+                    <div class="overview-card">
+                        <p><span class="card-number">2</span><br> Critical open</p>
+                    </div>
+                </div>
+            </section>
+            <section class="tickets-section">
+                <div class="tickets-header">
+                    <div class="filter">
+                        <label for="status-filter">Filter by Status:</label>
+                        <select id="status-filter">
+                            <option value="all">All</option>
+                            <option value="open">Open</option>
+                            <option value="closed">Closed</option>
+                            <option value="in-progress">In Progress</option>
+                        </select>
+                        <label for="status-filter">Filter by Priority:</label>
+                        <select id="priority-filter">
+                            <option value="all">All</option>
+                            <option value="open">Critical</option>
+                            <option value="closed">High</option>
+                            <option value="in-progress">Normal</option>
+                        </select>
+                        <label for="status-filter">Filter by Customer:</label>
+                        <select id="customer-filter">
+                            <option value="all">All</option>
+                            <option value="open">Open</option>
+                            <option value="closed">Closed</option>
+                            <option value="in-progress">In Progress</option>
+                        </select>
+                        <label for="status-filter">Filter by Responsible:</label>
+                        <select id="esponsible-filter">
+                            <option value="all">All</option>
+                            <option value="or">Oliver Rittinghaus</option>
+                            <option value="cg">Corinna Grauthoff</option>
+                            <option value="vk">Volker Kokott</option>
+                        </select>
+                        <div class="only-mine">
+                            <input type="checkbox" id="only-mine" name="only-mine">
+                            <label for="only-mine">only mine</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="data-table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th scope="col" data-i18n="table.no">No.</th>
+                                <th scope="col" data-i18n="table.customer">Customer</th>
+                                <th scope="col" data-i18n="table.subject">Subject</th>
+                                <th scope="col" data-i18n="table.robot">Robot</th>
+                                <th scope="col" data-i18n="table.status">Status</th>
+                                <th scope="col" data-i18n="table.priority">Priority</th>
+                                <th scope="col" data-i18n="table.responsible">Responsible</th>
+                                <th scope="col" data-i18n="table.created-on">Created on</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1049</a></th>
+                                <td>Hotel Seeblick</td>
+                                <td>Display bleibt schwarz</td>
+                                <td><span class="robot-model">Lobby · KettyBot</span></td>
+                                <td><span class="status-chip status-chip--in-progress">Open</span></td>
+                                <td><span class="priority priority--critical">Critical</span></td>
+                                <td>Assign</td>
+                                <td>10 minutes ago</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1048</a></th>
+                                <td>Gasthaus Zur Linde</td>
+                                <td>Roboter bleibt im Gang stehen</td>
+                                <td><span class="robot-model">Bella 2 · BellaBot</span></td>
+                                <td><span class="status-chip status-chip--in-progress">In Progress</span></td>
+                                <td><span class="priority priority--critical">Critical</span></td>
+                                <td>Oliver Rittinghaus</td>
+                                <td>heute, 09:12</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1047</a></th>
+                                <td>Restaurant Lindenhof</td>
+                                <td>Tablett erkennt kein Gewicht</td>
+                                <td><span class="robot-model">Bella · BellaBot</span></td>
+                                <td><span class="status-chip status-chip--in-progress">Open</span></td>
+                                <td><span class="priority priority--high">high</span></td>
+                                <td>Corinna Grauthoff</td>
+                                <td>vor 1 Std.</td>
+                            </tr>
+                                                        <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1045</a></th>
+                                <td>Gasthaus Zur Linde</td>
+                                <td>Akku lädt nicht vollständig</td>
+                                <td><span class="robot-model">Ketty 1 · KettyBot</span></td>
+                                <td><span class="status-chip status-chip--in-progress">Open</span></td>
+                                <td><span class="priority priority--high">high</span></td>
+                                <td>Volker Kokott</td>
+                                <td>gestern</td>
+                            </tr>
+                                                        <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1044</a></th>
+                                <td>Klinikum Nord (Kantine)</td>
+                                <td>Karte wird nicht gespeichert</td>
+                                <td><span class="robot-model">Holo 1 · HolaBot</span></td>
+                                <td><span class="status-chip status-chip--in-progress">Waiting for Customer</span></td>
+                                <td><span class="priority priority--normal">normal</span></td>
+                                <td>Oliver Rittinghaus</td>
+                                <td>gestern</td>
+                            </tr>
+                                                        <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1041</a></th>
+                                <td>Gasthaus Zur Linde</td>
+                                <td>Display reagiert verzögert</td>
+                                <td><span class="robot-model">Holly · HolaBot</span></td>
+                                <td><span class="status-chip status-chip--in-progress">Waiting for Customer</span></td>
+                                <td><span class="priority priority--normal">normal</span></td>
+                                <td>Assign</td>
+                                <td>08.12.2026</td>
+                            </tr>
+                                                        <tr>
+                                <th scope="row"><a href="ticket-details.html">T-1039</a></th>
+                                <td>Hotel Seeblick</td>
+                                <td>Wartungstermin vereinbaren</td>
+                                <td><span class="robot-model">Lobby · KettyBot</span></td>
+                                <td><span class="status-chip status-chip--in-progress">Closed</span></td>
+                                <td><span class="priority priority--normal">normal</span></td>
+                                <td>Oliver Rittinghaus</td>
+                                <td>05.12.2026</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>

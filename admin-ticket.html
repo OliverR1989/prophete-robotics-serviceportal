@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket details - Prophete Robotics Service Portal</title>
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles/variables.css">
+    <link rel="stylesheet" href="./styles/typography.css">
+    <link rel="stylesheet" href="./styles/base.css">
+    <link rel="stylesheet" href="./styles/layout.css">
+    <link rel="stylesheet" href="./styles/components.css">
+    <link rel="stylesheet" href="./styles/ticket-details.css">
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <p>Prophete Robotics</p>
+            <p>Service Portal</p>
+        </div>
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="overview.html" aria-current="page">Overview</a></li>
+                <li><a href="new-ticket.html">New Ticket</a></li>
+                <li><a href="my-robots.html">My Robots</a></li>
+            </ul>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="contact">
+                <p>Contact Support:</p>
+                <a href="tel:+1234567890">+1 (234) 567-890</a>
+                <a href="mailto:support@example.com">support@example.com</a>
+            </div>
+            <div class="legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Imprint</a>
+            </div>
+        </div>
+    </div>
+    <div class="page">
+        <header>
+            <div class="header-wrapper">
+                <p>Customer Portal</p>
+                <div class="header-right">
+                    <div class="user-info">
+                        <div class="user-initials">AB</div>
+                        <p>Alex Brown</p>
+                        <a class="btn" href="logout.html">Logout</a>
+                    </div>
+                    <div class="language-switcher">
+                        <label for="language-select">Language:</label>
+                        <select id="language-select">
+                            <option value="en" selected>English</option>
+                            <option value="de">Deutsch</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main>
+            <div class="main-header">
+                <a class="to-overview btn" href="overview.html">Back to Overview</a>
+                <p class="ticket-number">T-1048</p>
+                <h1>Robot stops in the aisle</h1>
+                <div class="status-priority">
+                    <p><span class="status-chip status-chip--in-progress">In progress</span></p>
+                    <p><span class="priority priority--critical">Critical</span></p>
+                </div>
+            </div>
+            <div class="main-content">
+                <section>
+                    <article class="customer-message">
+                        <div class="message">
+                            <div class="message-header">
+                                <p class="message-user">Gasthaus Zur Linde</p>
+                                <p class="message-date">19.12.2026, 07:45</p>
+                            </div>
+                            <div class="message-main-content">
+                                <p class="message-text">
+                                    Since this morning, Bella 2 keeps stopping at the same spot between tables 4 and 5
+                                    and reports 'Path blocked.' The aisle is clear.
+                                </p>
+                                <a href="#" class="message-attachment">fehler_gang_tisch4.jpg</a>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="timeline-event">
+                        <p class="ticket-status">Ticket created - Open - 19.12.2026</p>
+                    </div>
+                    <article class="service-message">
+                        <div class="message">
+                            <div class="message-header">
+                                <p class="message-user">Service-Team</p>
+                                <p class="message-date">19.12.2026, 08:46</p>
+                            </div>
+                            <div class="message-main-content">
+                                <p class="message-text">
+                                    Thanks for the photo. Please clean the sensors at the bottom of the front and
+                                    restart the robot. Let us know real quick if the error continues after that.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                    <div class="timeline-event">
+                        <p class="ticket-status">Status changed - in Progress - 19.12.2026, 8:46</p>
+                    </div>
+                    <article class="customer-message">
+                        <div class="message">
+                            <div class="message-header">
+                                <p class="message-user">Gasthaus Zur Linde</p>
+                                <p class="message-date">19.12.2026, 07:45</p>
+                            </div>
+                            <div class="message-main-content">
+                                <p class="message-text">
+                                    Sensors cleaned and restarted. The error still occurs.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                    <form class="create-new-message">
+                        <div class="new-message-main-content">
+                            <label for="write-answer">Write an answer</label>
+                            <textarea id="write-answer" name="write-answer"
+                                placeholder="please write an answer"></textarea>
+                        </div>
+                        <div class="new-message-footer">
+                            <div class="form-field">
+                                <label class="attachments" for="attachments">Attach file</label>
+                                <input class="visually-hidden" type="file" id="attachments" name="attachments"
+                                    accept="image/*,video/mp4" multiple>
+                            </div>
+                            <button type="submit" class="send-message btn">Send</button>
+                        </div>
+                    </form>
+                </section>
+                <aside>
+                    <div class="ticket-details card">
+                        <h2>Details</h2>
+                        <dl>
+                            <div class="information-card">
+                                <dt>Status</dt>
+                                <dd><span class="status-chip status-chip--in-progress">In progress</span></dd>
+                            </div>
+                            <div class="information-card">
+                                <dt>Priority</dt>
+                                <dd><span class="priority priority--critical">Critical</span></dd>
+                            </div>
+                            <div class="information-card">
+                                <dt>Category</dt>
+                                <dd>Navigation</dd>
+                            </div>
+                            <div class="information-card">
+                                <dt>Created</dt>
+                                <dd>19.12.2026</dd>
+                            </div>
+                            <div class="information-card">
+                                <dt>Responsible</dt>
+                                <dd>Service-Team</dd>
+                            </div>
+                        </dl>
+                    </div>
+                    <div class="ticket-details card">
+                        <h2>Robot</h2>
+                        <dl>
+                            <div class="information-card">
+                                <dt>Name</dt>
+                                <dd>Bella2</dd>
+                            </div>
+                            <div class="information-card">
+                                <dt>Model</dt>
+                                <dd>BellaBot</dd>
+                            </div>
+                            <div class="information-card">
+                                <dt>Serial number</dt>
+                                <dd>123456789</dd>
+                            </div>
+                            <div class="information-card">
+                                <dt>Location</dt>
+                                <dd>Caritas</dd>
+                            </div>
+                        </dl>
+                        <a class="my-robot btn" href="my-robots.html">My Robots</a>
+                    </div>
+                    <button type="button" class="ticket-close btn">Issues solved - close ticket</button>
+                </aside>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
