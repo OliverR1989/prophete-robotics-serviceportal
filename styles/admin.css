@@ -1,8 +1,8 @@
 main {
-    background-color: var(--color-admin-header-bg);
+    background-color: var(--color-admin-main-bg);
 }
 
-.sidebar {
+.sidebar--admin {
     background-color: var(--color-admin-sidebar-bg);
 }
 
@@ -16,16 +16,40 @@ main {
     color: var(--color-admin-sidebar-text);
 }
 
-.service-logo {
+.sidebar .service-logo {
     display: flex;
     align-self: flex-start;
     padding: 0 10px;
     border-radius: var(--radius-card);
     background-color: var(--color-admin-sidebar-logo-bg);
+    color: var(--color-admin-sidebar-logo-text);
 }
 
 .sidebar a {
+    display: flex;
+    align-items: center;
+    color: var(--color-admin-sidebar-link);
+}
+
+.sidebar .sidebar-footer p {
     color: var(--color-admin-sidebar-hint-text);
+    font-size: 0.8125rem;
+    line-height: 1.5;
+}
+
+.nav-badge {
+    margin-left: auto;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background-color: var(--color-admin-sidebar-logo-bg);
+    color: var(--color-admin-sidebar-logo-text);
+    font-size: 0.75rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .user-initials {
@@ -39,33 +63,33 @@ main {
     color: var(--color-admin-button-text);
 }
 
-.not-assigned {
+.card-number {
+    font-size: 1.5rem;
+}
+
+.card-number--not-assigned {
     color: var(--color-admin-number-unassigned);
-    font-size: 1.5rem;
 }
 
-.open {
+.card-number--open {
     color: var(--color-admin-number-open);
-    font-size: 1.5rem;
 }
 
-.in-progress {
+.card-number--in-progress {
     color: var(--color-admin-number-progress);
-    font-size: 1.5rem;
 }
 
-.waiting {
+.card-number--waiting {
     color: var(--color-admin-number-waiting);
-    font-size: 1.5rem;
 }
 
-.critical-open {
+.card-number--critical-open {
     color: var(--color-admin-number-critical);
-    font-size: 1.5rem;
 }
 
 .filter {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 1rem;
 }

@@ -15,7 +15,7 @@
 </head>
 
 <body>
-    <div class="sidebar">
+    <div class="sidebar sidebar--admin">
         <div class="sidebar-header">
             <p>Prophete Robotics</p>
             <p class="service-logo">Service-Team</p>
@@ -23,7 +23,10 @@
         <nav aria-label="Main Navigation">
             <ul>
                 <li><a href="admin-tickets.html" aria-current="page">All tickets</a></li>
-                <li><a href="admin-customer.html">Customer & Robots</a></li>
+                <li><a href="admin-customer.html">Customer & robots<span aria-label="2 pending"
+                            class="nav-badge">2</span></a>
+
+                </li>
                 <li><a href="#">Scheduling</a></li>
             </ul>
         </nav>
@@ -34,7 +37,7 @@
     <div class="page">
         <header>
             <div class="header-wrapper">
-                <p>Admin-area</p>
+                <p>Admin area</p>
                 <div class="header-right">
                     <div class="user-info">
                         <div class="user-initials">OR</div>
@@ -61,23 +64,23 @@
                 </div>
                 <div class="overview-cards">
                     <div class="overview-card">
-                        <span class="card-number not-assigned">2</span>
+                        <span class="card-number card-number--not-assigned">2</span>
                         <span>Not assigned</span>
                     </div>
                     <div class="overview-card">
-                        <span class="card-number open">3</span>
+                        <span class="card-number card-number--open">3</span>
                         <span>Open</span>
                     </div>
                     <div class="overview-card">
-                        <span class="card-number in-progress">1</span>
+                        <span class="card-number card-number--in-progress">1</span>
                         <span>In Progress</span>
                     </div>
                     <div class="overview-card">
-                        <span class="card-number waiting">1</span>
+                        <span class="card-number card-number--waiting">1</span>
                         <span>Waiting for Customer</span>
                     </div>
                     <div class="overview-card">
-                        <span class="card-number critical-open">2</span>
+                        <span class="card-number card-number--critical-open">2</span>
                         <span>Critical open</span>
                     </div>
                 </div>
@@ -86,9 +89,10 @@
                 <div class="tickets-header">
                     <div class="filter">
                         <div class="searchbar">
-                <input data-id="search-input" aria-label="search ticket-number" type="text" name="name" placeholder="T-Number">
-                <button disabled="" aria-label="search ticket-number" data-id="search-button" class="search-btn" id="search-button">Search</button>
-            </div>
+                            <input data-id="search-input" aria-label="search ticket-number" type="search"
+                                name="ticket-number" placeholder="T-Number">
+                            <button class="btn" id="search-button">Search</button>
+                        </div>
                         <div class="filter-status">
                             <label for="status-filter">Status:</label>
                             <select id="status-filter">
@@ -96,15 +100,16 @@
                                 <option value="open">Open</option>
                                 <option value="closed">Closed</option>
                                 <option value="in-progress">In Progress</option>
+                                <option value="waiting">Waiting for customer</option>
                             </select>
                         </div>
                         <div class="filter-priority">
                             <label for="priority-filter">Priority:</label>
                             <select id="priority-filter">
                                 <option value="all">All</option>
-                                <option value="open">Critical</option>
-                                <option value="closed">High</option>
-                                <option value="in-progress">Normal</option>
+                                <option value="critical">Critical</option>
+                                <option value="high">High</option>
+                                <option value="normal">Normal</option>
                             </select>
                         </div>
                         <div class="filter-customer">
@@ -127,7 +132,7 @@
                         </div>
                         <div class="only-mine">
                             <input type="checkbox" id="only-mine" name="only-mine">
-                            <label for="only-mine">only mine</label>
+                            <label for="only-mine">Only mine</label>
                         </div>
                     </div>
                 </div>
@@ -149,17 +154,17 @@
                             <tr>
                                 <th scope="row"><a href="admin-ticket.html">T-1049</a></th>
                                 <td>Hotel Seeblick</td>
-                                <td>Display bleibt schwarz</td>
+                                <td>Display stays black</td>
                                 <td><span class="robot-model">Lobby · KettyBot</span></td>
                                 <td><span class="status-chip status-chip--open">Open</span></td>
                                 <td><span class="priority priority--critical">Critical</span></td>
-                                <td><button class="btn assign-btn">Assign</button></td>
+                                <td><button type="button" class="btn assign-btn">Assign</button></td>
                                 <td>10 minutes ago</td>
                             </tr>
                             <tr>
                                 <th scope="row"><a href="admin-ticket.html">T-1048</a></th>
                                 <td>Gasthaus Zur Linde</td>
-                                <td>Roboter bleibt im Gang stehen</td>
+                                <td>Robot stops in the hallway</td>
                                 <td><span class="robot-model">Bella 2 · BellaBot</span></td>
                                 <td><span class="status-chip status-chip--in-progress">In Progress</span></td>
                                 <td><span class="priority priority--critical">Critical</span></td>
@@ -169,7 +174,7 @@
                             <tr>
                                 <th scope="row"><a href="admin-ticket.html">T-1047</a></th>
                                 <td>Restaurant Lindenhof</td>
-                                <td>Tablett erkennt kein Gewicht</td>
+                                <td>Tablet doesn't detect any weight</td>
                                 <td><span class="robot-model">Bella · BellaBot</span></td>
                                 <td><span class="status-chip status-chip--open">Open</span></td>
                                 <td><span class="priority priority--high">High</span></td>
@@ -179,7 +184,7 @@
                             <tr>
                                 <th scope="row"><a href="admin-ticket.html">T-1045</a></th>
                                 <td>Gasthaus Zur Linde</td>
-                                <td>Akku lädt nicht vollständig</td>
+                                <td>Battery isn't charging fully</td>
                                 <td><span class="robot-model">Ketty 1 · KettyBot</span></td>
                                 <td><span class="status-chip status-chip--open">Open</span></td>
                                 <td><span class="priority priority--high">High</span></td>
@@ -189,7 +194,7 @@
                             <tr>
                                 <th scope="row"><a href="admin-ticket.html">T-1044</a></th>
                                 <td>Klinikum Nord (Kantine)</td>
-                                <td>Karte wird nicht gespeichert</td>
+                                <td>Card is not being saved</td>
                                 <td><span class="robot-model">Holo 1 · HolaBot</span></td>
                                 <td><span class="status-chip status-chip--waiting">Waiting for Customer</span></td>
                                 <td><span class="priority priority--normal">Normal</span></td>
@@ -199,17 +204,17 @@
                             <tr>
                                 <th scope="row"><a href="admin-ticket.html">T-1041</a></th>
                                 <td>Gasthaus Zur Linde</td>
-                                <td>Display reagiert verzögert</td>
+                                <td>Display is responding slowly</td>
                                 <td><span class="robot-model">Holly · HolaBot</span></td>
                                 <td><span class="status-chip status-chip--waiting">Waiting for Customer</span></td>
                                 <td><span class="priority priority--normal">Normal</span></td>
-                                <td><button class="btn assign-btn">Assign</button></td>
+                                <td><button type="button" class="btn assign-btn">Assign</button></td>
                                 <td>08.12.2026</td>
                             </tr>
                             <tr>
                                 <th scope="row"><a href="admin-ticket.html">T-1039</a></th>
                                 <td>Hotel Seeblick</td>
-                                <td>Wartungstermin vereinbaren</td>
+                                <td>Schedule a maintenance appointment</td>
                                 <td><span class="robot-model">Lobby · KettyBot</span></td>
                                 <td><span class="status-chip status-chip--closed">Closed</span></td>
                                 <td><span class="priority priority--normal">Normal</span></td>
