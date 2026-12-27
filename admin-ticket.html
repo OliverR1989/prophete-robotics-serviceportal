@@ -4,49 +4,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ticket details - Prophete Robotics Service Portal</title>
+    <title>Edit ticket - Prophete Robotics Service Portal</title>
     <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles/variables.css">
     <link rel="stylesheet" href="./styles/typography.css">
     <link rel="stylesheet" href="./styles/base.css">
     <link rel="stylesheet" href="./styles/layout.css">
     <link rel="stylesheet" href="./styles/components.css">
-    <link rel="stylesheet" href="./styles/ticket-details.css">
+    <link rel="stylesheet" href="./styles/admin-ticket.css">
+    <link rel="stylesheet" href="./styles/admin.css">
+
 </head>
 
 <body>
-    <div class="sidebar">
+    <div class="sidebar sidebar--admin">
         <div class="sidebar-header">
             <p>Prophete Robotics</p>
-            <p>Service Portal</p>
+            <p class="service-logo">Service-Team</p>
         </div>
         <nav aria-label="Main Navigation">
             <ul>
-                <li><a href="overview.html" aria-current="page">Overview</a></li>
-                <li><a href="new-ticket.html">New Ticket</a></li>
-                <li><a href="my-robots.html">My Robots</a></li>
+                <li><a href="admin-tickets.html" aria-current="page">All tickets</a></li>
+                <li><a href="admin-customer.html">Customer & robots<span aria-label="2 pending"
+                            class="nav-badge">2</span></a>
+
+                </li>
+                <li><a href="#">Scheduling</a></li>
             </ul>
         </nav>
         <div class="sidebar-footer">
-            <div class="contact">
-                <p>Contact Support:</p>
-                <a href="tel:+1234567890">+1 (234) 567-890</a>
-                <a href="mailto:support@example.com">support@example.com</a>
-            </div>
-            <div class="legal">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Imprint</a>
-            </div>
+            <p>Internal area – customers can't see this page</p>
         </div>
     </div>
     <div class="page">
         <header>
             <div class="header-wrapper">
-                <p>Customer Portal</p>
+                <p>Admin area</p>
                 <div class="header-right">
                     <div class="user-info">
-                        <div class="user-initials">AB</div>
-                        <p>Alex Brown</p>
+                        <div class="user-initials">OR</div>
+                        <p>Oliver R</p>
                         <a class="btn" href="logout.html">Logout</a>
                     </div>
                     <div class="language-switcher">
@@ -61,12 +58,13 @@
         </header>
         <main>
             <div class="main-header">
-                <a class="to-overview btn" href="overview.html">Back to Overview</a>
-                <p class="ticket-number">T-1048</p>
+                <a class="to-overview btn" href="admin-tickets.html">Back to All tickets</a>
+                <p class="ticket-number">T-1048 · Gasthaus Zur Linde</p>
                 <h1>Robot stops in the aisle</h1>
                 <div class="status-priority">
                     <p><span class="status-chip status-chip--in-progress">In progress</span></p>
                     <p><span class="priority priority--critical">Critical</span></p>
+                    <p><span>Category: Navigation</span></p>
                 </div>
             </div>
             <div class="main-content">
@@ -110,7 +108,7 @@
                         <div class="message">
                             <div class="message-header">
                                 <p class="message-user">Gasthaus Zur Linde</p>
-                                <p class="message-date">19.12.2026, 07:45</p>
+                                <p class="message-date">19.12.2026, 09:45</p>
                             </div>
                             <div class="message-main-content">
                                 <p class="message-text">
@@ -119,45 +117,116 @@
                             </div>
                         </div>
                     </article>
+                    <article class="internal-message">
+                        <div class="message">
+                            <div class="message-header">
+                                <p class="message-user">Internal note · Oliver R. · not visible to customers</p>
+                                <p class="message-date">19.12.2026, 10:45</p>
+                            </div>
+                            <div class="message-main-content">
+                                <p class="message-text">
+                                    Probably the sensor is dirty or the card is faulty at that spot. If remote
+                                    maintenance doesn't help: schedule an on-site appointment.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
                     <form class="create-new-message">
+                        <div class="new-message-header">
+                            <button type="button" class="btn" aria-pressed="true">Reply to customer</button>
+                            <button type="button" class="btn" aria-pressed="false">Internal note</button>
+                        </div>
                         <div class="new-message-main-content">
-                            <label for="write-answer">Write an answer</label>
+                            <label class="answer-label" for="write-answer">Reply to Gasthaus Zur Linde</label>
                             <textarea id="write-answer" name="write-answer"
-                                placeholder="please write an answer"></textarea>
+                                placeholder="Reply to Gasthaus Zur Linde"></textarea>
                         </div>
                         <div class="new-message-footer">
-                            <div class="form-field">
-                                <label class="attachments" for="attachments">Attach file</label>
-                                <input class="visually-hidden" type="file" id="attachments" name="attachments"
-                                    accept="image/*,video/mp4" multiple>
+                            <div class="attachments-template">
+                                <div class="form-field">
+                                    <label class="attachments" for="attachments">Attach file</label>
+                                    <input class="visually-hidden" type="file" id="attachments" name="attachments"
+                                        accept="image/*,video/mp4" multiple>
+                                </div>
+                                <div class="filter-status">
+                                    <label class="template-label" for="status-filter">Status:</label>
+                                    <select id="status-filter">
+                                        <option value="template">Insert template</option>
+                                        <option value="restart">Please restart</option>
+                                        <option value="appointment">Suggest appointment</option>
+                                        <option value="closed">Ticket will be closed</option>
+                                    </select>
+                                </div>
                             </div>
                             <button type="submit" class="send-message btn">Send</button>
                         </div>
                     </form>
                 </section>
                 <aside>
+                    <div class="ticket-edit card">
+                        <h2>Edit</h2>
+                        <dl>
+                            <div class="edit-card">
+                                <div class="edit-status">
+                                    <label for="status-filter">Status:</label>
+                                    <select id="status-filter-edit">
+                                        <option value="open">Open</option>
+                                        <option value="progress">In progress</option>
+                                        <option value="waiting">Waiting for customer</option>
+                                        <option value="done">Done</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="edit-card">
+                                <div class="edit-status">
+                                    <label for="priority-filter">Priority:</label>
+                                    <select id="priority-filter-edit">
+                                        <option value="critical">Critical</option>
+                                        <option value="high">High</option>
+                                        <option value="waiting">Normal</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="edit-card">
+                                <div class="edit-status">
+                                    <label for="priority-filter">Responsible:</label>
+                                    <select id="responsible-filter-edit">
+                                        <option value="oliver">Oliver R.</option>
+                                        <option value="corinna">Corinna G.</option>
+                                        <option value="volker">Volker K.</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="edit-card">
+                                <label for="date">On-site appointment</label>
+                                <input type="date">
+                            </div>
+                            <p class="field-hint">The customer will be informed by email.</p>
+                        </dl>
+                        <button class="btn" type="button">Save changes</button>
+                    </div>
                     <div class="ticket-details card">
-                        <h2>Details</h2>
+                        <h2>Customer</h2>
                         <dl>
                             <div class="information-card">
-                                <dt>Status</dt>
-                                <dd><span class="status-chip status-chip--in-progress">In progress</span></dd>
+                                <dt>Company</dt>
+                                <dd>Gasthaus zur Linde</dd>
                             </div>
                             <div class="information-card">
-                                <dt>Priority</dt>
-                                <dd><span class="priority priority--critical">Critical</span></dd>
+                                <dt>Customer Number</dt>
+                                <dd>K-00000001</dd>
                             </div>
                             <div class="information-card">
-                                <dt>Category</dt>
-                                <dd>Navigation</dd>
+                                <dt>Contact person</dt>
+                                <dd>Max Mustermann</dd>
                             </div>
                             <div class="information-card">
-                                <dt>Created</dt>
-                                <dd>19.12.2026</dd>
+                                <dt>Phone Number</dt>
+                                <dd>01234 56789</dd>
                             </div>
                             <div class="information-card">
-                                <dt>Responsible</dt>
-                                <dd>Service-Team</dd>
+                                <dt>Service contract</dt>
+                                <dd><span class="status chip">Yes</span></dd>
                             </div>
                         </dl>
                     </div>
@@ -180,10 +249,16 @@
                                 <dt>Location</dt>
                                 <dd>Caritas</dd>
                             </div>
+                            <div class="information-card">
+                                <dt>last maintaince</dt>
+                                <dd>14.10.2026</dd>
+                            </div>
+                            <div class="information-card">
+                                <dt>last ticket:</dt>
+                                <dd><a href="#">T-1036</a></dd>
+                            </div>
                         </dl>
-                        <a class="my-robot btn" href="my-robots.html">My Robots</a>
                     </div>
-                    <button type="button" class="ticket-close btn">Issues solved - close ticket</button>
                 </aside>
             </div>
         </main>

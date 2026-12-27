@@ -7,7 +7,7 @@
     --color-background: #F6F7F9;
     --color-background-secondary: #c4c1c1ae;
     --color-bg-message-customer: #8aaefbb3;
-    
+
     --color-card: #FFFFFF;
     --color-error: #DC2626;
     --color-sidebar: #1E293B;
@@ -53,6 +53,12 @@
     --color-admin-number-progress: #1E40AF;
     --color-admin-number-waiting: #5B21B6;
     --color-admin-number-critical: #DC2626;
+
+    --color-toggle-bg: #FFFFFF;
+    --color-toggle-border: #CBD5E1;
+    --color-toggle-text: #334155;
+    --color-toggle-active-bg: #1E293B;
+    --color-toggle-active-text: #FFFFFF;
 
     --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 

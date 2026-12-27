@@ -1,0 +1,218 @@
+.main-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.to-overview {
+    width: fit-content;
+}
+
+.ticket-number {
+    font-size: 0.875rem;
+    color: var(--color-text-light);
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: 1.5fr 0.5fr;
+    gap: 1.5rem;
+}
+
+.status-priority {
+    display: flex;
+    gap: 1rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.service-message {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-right: 50px;
+    gap: 0.875rem;
+    background-color: var(--color-card);
+    border-radius: var(--radius-card);
+    box-shadow: var(--box-shadow);
+}
+
+.customer-message {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-left: 50px;
+    gap: 0.875rem;
+    background-color: var(--color-bg-message-customer);
+    border-radius: var(--radius-card);
+    box-shadow: var(--box-shadow);
+}
+
+.internal-message {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 0.875rem;
+    background-color: var(--color-admin-internal-message-bg);
+    border: 2px dotted var(--color-admin-internal-message-border);
+    color: var(--color-admin-internal-message-text);
+    border-radius: var(--radius-card);
+    box-shadow: var(--box-shadow);
+}
+
+
+.message-header {
+    display: flex;
+    gap: 0.875rem;
+}
+
+.message-user {
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+}
+
+.message-date {
+    display: flex;
+    align-items: center;
+    font-size: 0.875rem;
+    color: var(--color-text-light);
+}
+
+.message-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+}
+
+.timeline-event {
+    display: flex;
+    padding: 5px;
+    align-items: center;
+    align-self: center;
+    justify-content: center;
+    gap: 0.875rem;
+    border-radius: var(--radius-card);
+    background-color: var(--color-background-secondary);
+    box-shadow: var(--box-shadow);
+}
+
+.timeline-event p {
+    font-size: 0.75rem;
+    color: var(--color-text-light);
+}
+
+.create-new-message {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    gap: 1rem;
+    background-color: var(--color-card);
+    border-radius: var(--radius-card);
+    box-shadow: var(--box-shadow);
+}
+
+.new-message-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.new-message-main-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.new-message-main-content textarea {
+    width: 100%;
+    min-height: 6rem;
+}
+
+.new-message-footer {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+    padding: 15px;
+    background-color: var(--color-card);
+    border-radius: var(--radius-card);
+    box-shadow: var(--box-shadow);
+}
+
+.edit-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 4px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.edit-status {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.information-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.information-card:last-child {
+    border-bottom: none;
+}
+
+dl {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+dt {
+    color: var(--color-text-light);
+    font-size: 0.875rem;
+}
+
+dd {
+    font-size: 0.875rem;
+}
+
+.attachments-template {
+    display: flex;
+    align-items: center;
+}
+
+.attachments {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+.answer-label,
+.template-label {
+    visibility: hidden;
+}
