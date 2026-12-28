@@ -58,7 +58,7 @@ section {
     padding: 10px;
     gap: 0.875rem;
     background-color: var(--color-admin-internal-message-bg);
-    border: 2px dotted var(--color-admin-internal-message-border);
+    border: 2px dashed var(--color-admin-internal-message-border);
     color: var(--color-admin-internal-message-text);
     border-radius: var(--radius-card);
     box-shadow: var(--box-shadow);
@@ -162,13 +162,12 @@ aside {
     flex-direction: column;
     justify-content: space-between;
     padding: 4px;
-    border-bottom: 1px solid var(--color-border);
+    gap: 0.5rem;
 }
 
 .edit-status {
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
     gap: 0.5rem;
 }
 
@@ -202,6 +201,7 @@ dd {
 .attachments-template {
     display: flex;
     align-items: center;
+    gap: 10px;
 }
 
 .attachments {
@@ -212,7 +212,36 @@ dd {
     cursor: pointer;
 }
 
-.answer-label,
-.template-label {
-    visibility: hidden;
+.toggle-btn {
+    padding: 8px 14px;
+    border: 1px solid var(--color-toggle-border);
+    border-radius: var(--radius-button);
+    background-color: var(--color-toggle-bg);
+    color: var(--color-toggle-text);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.toggle-btn[aria-pressed="true"] {
+    border-color: var(--color-toggle-active-bg);
+    background-color: var(--color-toggle-active-bg);
+    color: var(--color-toggle-active-text);
+}
+
+.toggle-btn--internal {
+    padding: 8px 14px;
+    border: 1px dashed var(--color-admin-internal-message-border);
+    border-radius: var(--radius-button);
+    background-color: var(--color-admin-internal-message-bg);
+    color: var(--color-admin-internal-message-text);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.toggle-btn--internal[aria-pressed="true"] {
+    border-color: var(--color-admin-sidebar-logo-bg);
+    background-color: var(--color-admin-sidebar-logo-bg);
+    color: var(--color-admin-sidebar-logo-text);
 }
