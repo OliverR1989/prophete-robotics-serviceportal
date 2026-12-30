@@ -11,42 +11,38 @@
     <link rel="stylesheet" href="./styles/base.css">
     <link rel="stylesheet" href="./styles/layout.css">
     <link rel="stylesheet" href="./styles/components.css">
-    <link rel="stylesheet" href="./styles/overview.css">
+    <link rel="stylesheet" href="./styles/admin.css">
+    <link rel="stylesheet" href="./styles/admin-customer.css">
 </head>
 
 <body>
-    <div class="sidebar">
+    <div class="sidebar sidebar--admin">
         <div class="sidebar-header">
             <p>Prophete Robotics</p>
-            <p>Service Portal</p>
+            <p class="service-logo">Service-Team</p>
         </div>
         <nav aria-label="Main Navigation">
             <ul>
-                <li><a href="overview.html" aria-current="page">Overview</a></li>
-                <li><a href="new-ticket.html">New Ticket</a></li>
-                <li><a href="my-robots.html">My Robots</a></li>
+                <li><a href="admin-tickets.html">All tickets</a></li>
+                <li><a href="admin-customer.html" aria-current="page">Customer & robots<span aria-label="2 pending"
+                            class="nav-badge">2</span></a>
+
+                </li>
+                <li><a href="#">Scheduling</a></li>
             </ul>
         </nav>
         <div class="sidebar-footer">
-            <div class="contact">
-                <p>Contact Support:</p>
-                <a href="tel:+1234567890">+1 (234) 567-890</a>
-                <a href="mailto:support@example.com">support@example.com</a>
-            </div>
-            <div class="legal">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Imprint</a>
-            </div>
+            <p>Internal area – customers can't see this page</p>
         </div>
     </div>
     <div class="page">
         <header>
             <div class="header-wrapper">
-                <p>Customer Portal</p>
+                <p>Admin area</p>
                 <div class="header-right">
                     <div class="user-info">
-                        <div class="user-initials">AB</div>
-                        <p>Alex Brown</p>
+                        <div class="user-initials">OR</div>
+                        <p>Oliver R</p>
                         <a class="btn" href="logout.html">Logout</a>
                     </div>
                     <div class="language-switcher">
@@ -60,78 +56,133 @@
             </div>
         </header>
         <main>
-            <section class="overview-section">
-                <div class="overview-header">
-                    <div class="welcome-message">
-                        <h1>Overview</h1>
-                        <p>Welcome, Alex!</p>
-                    </div>
-                    <a href="new-ticket.html" class="btn">Create New Ticket</a>
+            <div class="main-header">
+                <div class="main-title">
+                    <h1>Customer & Robots</h1>
+                    <p>4 customers · 10 robots</p>
                 </div>
-                <div class="overview-cards">
-                    <div class="overview-card">
-                        <p><span class="card-number">3</span><br> Robots Registered</p>
+                <button class="btn" type="button">Add customer</button>
+            </div>
+            <section class="approval-section">
+                <h2>Waiting for approval (2)</h2>
+                <div class="approval-cards">
+                    <div class="approval-card">
+                        <div class="card-header">
+                            <p>Café am Markt</p>
+                            <p>today, 08:05</p>
+                        </div>
+                        <div class="card-main">
+                            <dl>
+                                <div class="information-card">
+                                    <dt>Contact</dt>
+                                    <dd>B. Schulz</dd>
+                                </div>
+                                <div class="information-card">
+                                    <dt>E-Mail</dt>
+                                    <dd>cafe@example.com</dd>
+                                </div>
+                                <div class="information-card">
+                                    <dt>Customer number</dt>
+                                    <dd>N/A</dd>
+                                </div>
+                            </dl>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn" type="button">Approval</button>
+                            <button class="btn btn-secondary" type="button">Reject</button>
+                        </div>
                     </div>
-                    <div class="overview-card">
-                        <p><span class="card-number">2</span><br> Tickets Open</p>
-                    </div>
-                    <div class="overview-card">
-                        <p><span class="card-number">5</span><br> Tickets Closed</p>
-                    </div>
-                    <div class="overview-card">
-                        <p><span class="card-number">1</span><br> Ticket In Progress</p>
+                    <div class="approval-card">
+                        <div class="card-header">
+                            <p>Pflegeheim Sonnenhof</p>
+                            <p>yesterday</p>
+                        </div>
+                        <div class="card-main">
+                            <dl>
+                                <div class="information-card">
+                                    <dt>Contact</dt>
+                                    <dd>J. Becker</dd>
+                                </div>
+                                <div class="information-card">
+                                    <dt>E-Mail</dt>
+                                    <dd>verwaltung@example.com</dd>
+                                </div>
+                                <div class="information-card">
+                                    <dt>Customer number</dt>
+                                    <dd>N/A</dd>
+                                </div>
+                            </dl>
+                        </div>
+                        <div class="card-footer">
+                            <button class="btn" type="button">Approval</button>
+                            <button class="btn btn-secondary" type="button">Reject</button>
+                        </div>
                     </div>
                 </div>
+
             </section>
-            <section class="tickets-section">
-                <div class="tickets-header">
-                    <h2>My Tickets</h2>
-                    <div class="filter">
-                        <label for="status-filter">Filter by Status:</label>
-                        <select id="status-filter">
-                            <option value="all">All</option>
-                            <option value="open">Open</option>
-                            <option value="closed">Closed</option>
-                            <option value="in-progress">In Progress</option>
-                        </select>
-                    </div>
-                </div>
+            <section class="customer-section">
+                <h2>Customer</h2>
                 <div class="data-table-wrapper">
                     <table class="data-table">
                         <thead>
                             <tr>
-                                <th scope="col" data-i18n="table.no">No.</th>
-                                <th scope="col" data-i18n="table.subject">Subject</th>
-                                <th scope="col" data-i18n="table.robot">Robot</th>
-                                <th scope="col" data-i18n="table.status">Status</th>
-                                <th scope="col" data-i18n="table.priority">Priority</th>
-                                <th scope="col" data-i18n="table.updated">Updated</th>
+                                <th scope="col" data-i18n="table.company">Company</th>
+                                <th scope="col" data-i18n="table.contact">Contact</th>
+                                <th scope="col" data-i18n="table.city">City</th>
+                                <th scope="col" data-i18n="table.robots">Robots</th>
+                                <th scope="col" data-i18n="table.open-tickets">Open Tickets</th>
+                                <th scope="col" data-i18n="table.service-contract">Service contract</th>
+                                <th scope="col" data-i18n="table.action">Action</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <th scope="row"><a href="ticket-details.html">T-1048</a></th>
-                                <td>Robot stops in the aisle</td>
-                                <td>Bella 2 <span class="robot-model">BellaBot</span></td>
-                                <td><span class="status-chip status-chip--in-progress">In progress</span></td>
-                                <td><span class="priority priority--critical">Critical</span></td>
-                                <td>Today, 09:12</td>
+                                <th scope="row">Gasthaus Zur Linde</th>
+                                <td>A. Müller</td>
+                                <td>Münster</td>
+                                <td>4</td>
+                                <td>2</td>
+                                <td class="service-contract"><span
+                                        class="status-chip status-chip--online">Active</span><span>until
+                                        31.12.2027</span>
+                                </td>
+                                <td><button class="btn btn-secondary" type="button">Manage robots</button></td>
                             </tr>
                             <tr>
-                                <th scope="row"><a href="ticket-details.html">T-1045</a></th>
-                                <td>Battery does not fully charge</td>
-                                <td>Ketty 1 <span class="robot-model">KettyBot</span></td>
-                                <td><span class="status-chip status-chip--open">Open</span></td>
-                                <td><span class="priority priority--high">High</span></td>
-                                <td>Yesterday</td>
+                                <th scope="row">Hotel Seeblick</th>
+                                <td>T. Schröder</td>
+                                <td>Bielefeld</td>
+                                <td>2</td>
+                                <td>1</td>
+                                <td class="service-contract"><span
+                                        class="status-chip status-chip--online">Active</span><span>until
+                                        30.06.2027</span>
+                                </td>
+                                <td><button class="btn btn-secondary" type="button">Manage robots</button></td>
                             </tr>
                             <tr>
-                                <th scope="row"><a href="ticket-details.html">T-1036</a></th>
-                                <td>Noise from left wheel</td>
-                                <td>Bella 1 <span class="robot-model">BellaBot</span></td>
-                                <td><span class="status-chip status-chip--closed">Closed</span></td>
-                                <td><span class="priority priority--normal">Normal</span></td>
-                                <td>12/02/2026</td>
+                                <th scope="row">Restaurant Lindenhof</th>
+                                <td>P. Wagner</td>
+                                <td>Gütersloh</td>
+                                <td>1</td>
+                                <td>1</td>
+                                <td class="service-contract"><span
+                                        class="status-chip status-chip--online">Active</span><span>until
+                                        31.03.2027</span>
+                                </td>
+                                <td><button class="btn btn-secondary" type="button">Manage robots</button></td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Klinikum Nord (Kantine)</th>
+                                <td>L. Klein</td>
+                                <td>Hamm</td>
+                                <td>3</td>
+                                <td>1</td>
+                                <td class="service-contract"><span
+                                        class="status-chip status-chip--maintenance">Expiring</span><span>until
+                                        31.12.2026</span></td>
+                                <td><button class="btn btn-secondary" type="button">Manage robots</button></td>
                             </tr>
                         </tbody>
                     </table>

@@ -230,14 +230,9 @@ dd {
 }
 
 .toggle-btn--internal {
-    padding: 8px 14px;
-    border: 1px dashed var(--color-admin-internal-message-border);
-    border-radius: var(--radius-button);
+    border-color: var(--color-admin-internal-message-border);
     background-color: var(--color-admin-internal-message-bg);
     color: var(--color-admin-internal-message-text);
-    font-size: 0.875rem;
-    font-weight: 600;
-    cursor: pointer;
 }
 
 .toggle-btn--internal[aria-pressed="true"] {
