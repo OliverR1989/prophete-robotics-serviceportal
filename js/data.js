@@ -98,12 +98,74 @@ const users = [
         role: 'customer',
         customerId: 'c1',
     },
-       {
+    {
         id: 'u2',
         email: 'oliver@example.com',
         password: 'demo4321',
         name: 'Oliver R',
         role: 'admin',
         customerId: null,
+    },
+];
+
+const tickets = [
+    {
+        id: 'T-1048',
+        customerId: 'c1',
+        robotId: 'r2',
+        subject: 'Robot stops in the aisle',
+        category: 'navigation',
+        status: 'in-progress',
+        priority: 'critical',
+        assignedTo: 'u2',
+        contactPerson: 'A. Müller',
+        contactPhone: '01234 56789',
+        errorCode: null,
+        createdAt: '2026-12-19T07:45',
+        updatedAt: '2026-12-19T07:45',
+        messages: [
+            {
+                type: 'customer',
+                authorId: 'u1',
+                text: 'Since this morning, Bella 2 keeps stopping at the same spot between tables 4 and 5 and reports "Path blocked." The aisle is clear.',
+                createdAt: '2026-12-19T07:45',
+                attachments: ['fehler_gang_tisch4.jpg'],
+            },
+            {
+                type: 'event',
+                authorId: null,
+                text: 'open',
+                createdAt: '2026-12-19T07:45',
+                attachments: [],
+            },
+            {
+                type: 'service',
+                authorId: 'u2',
+                text: 'Thanks for the photo. Please clean the sensors at the bottom of the front and restart the robot. Let us know real quick if the error continues after that.',
+                createdAt: '2026-12-19T08:46',
+                attachments: [],
+            },
+            {
+                type: 'event',
+                authorId: null,
+                text: 'in-progress',
+                createdAt: '2026-12-19T08:46',
+                attachments: [],
+            },
+            {
+                type: 'customer',
+                authorId: 'u1',
+                text: 'Sensors cleaned and restarted. The error still occurs.',
+                createdAt: '2026-12-19T09:45',
+                attachments: [],
+            },
+            {
+                type: 'internal',
+                authorId: 'u2',
+                text: 'Probably the sensor is dirty or the card is faulty at that spot. If remote maintenance does not help: schedule an on-site appointment.',
+                createdAt: '2026-12-19T10:45',
+                attachments: [],
+            },
+        ],
     },
 ];
